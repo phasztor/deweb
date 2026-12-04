@@ -97,8 +97,8 @@ async function onMsg(m){if(m.data&&m.data.type==='answer'&&!done){await pc.setRe
 async function loop(){while(!done){try{const r=await fetch('/signal?to='+me+'&since='+since).then(r=>r.json());since=r.since;for(const m of r.msgs)await onMsg(m)}catch{}await new Promise(r=>setTimeout(r,400))}}
 $('join').onclick=async()=>{const t=$('token').value.trim();if(!t.startsWith('chaps:'))return log('bad token');let inv;try{inv=parse(t)}catch{return log('bad payload')}
 log('joining '+inv.app+'/'+inv.room+' (LAN via laptop server)')
-pc=new RTCPeerConnection();pc.createDataChannel('chaps')
-pc.ondatachannel=e=>{e.channel.onopen=()=>{done=true;log('CONNECTED rung 1 — data channel open (LAN)')}}
+pc=new RTCPeerConnection();const dc=pc.createDataChannel('chaps')
+dc.onopen=()=>{done=true;log('CONNECTED rung 1 — data channel open (LAN)')}
 await pc.setLocalDescription(await pc.createOffer());await waitIce(pc)
 await post('host',{type:'offer',sdp:pc.localDescription});log('offer sent, waiting for answer...');loop()
 setTimeout(()=>{if(!done){done=true;log('no answer in 20s — is the host page open?')}},20000)}

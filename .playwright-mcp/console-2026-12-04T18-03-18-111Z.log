@@ -4,3 +4,21 @@
 [   15053ms] [LOG] answered jvzafei @ http://localhost:8097/host:4
 [   15496ms] [LOG] host conn: connected @ http://localhost:8097/host:4
 [   15503ms] [LOG] PEER CONNECTED — data channel open (rung 1, LAN) @ http://localhost:8097/host:4
+[   60311ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8097/signal?to=host&since=2:0
+[   60718ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8097/signal?to=host&since=2:0
+[   61123ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8097/signal?to=host&since=2:0
+[   61529ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8097/signal?to=host&since=2:0
+[   61933ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8097/signal?to=host&since=2:0
+[   62338ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8097/signal?to=host&since=2:0
+[   62744ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8097/signal?to=host&since=2:0
+[   63147ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8097/signal?to=host&since=2:0
+[   63554ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8097/signal?to=host&since=2:0
+[   63965ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8097/signal?to=host&since=2:0
+[   64375ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8097/signal?to=host&since=2:0
+[   64790ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8097/signal?to=host&since=2:0
+[   65198ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8097/signal?to=host&since=2:0
+[   65602ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8097/signal?to=host&since=2:0
+[   66006ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8097/signal?to=host&since=2:0
+[   66411ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8097/signal?to=host&since=2:0
+[   66819ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8097/signal?to=host&since=2:0
+[   67228ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8097/signal?to=host&since=2:0
