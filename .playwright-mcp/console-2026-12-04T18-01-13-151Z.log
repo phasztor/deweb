@@ -1,0 +1,8 @@
+[     889ms] [LOG] hosting chaps.local/demo @ http://localhost:8096/host:5
+[     928ms] [LOG] waiting for a peer... @ http://localhost:8096/host:5
+[     954ms] [ERROR] WebSocket connection to 'wss://tracker.webtorrent.dev/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[     954ms] [ERROR] WebSocket connection to 'wss://tracker.openwebtorrent.com/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[     954ms] [ERROR] WebSocket connection to 'wss://tracker.btorrent.xyz/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[    4307ms] [ERROR] WebSocket connection to 'wss://tracker.webtorrent.dev/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[    4309ms] [ERROR] WebSocket connection to 'wss://tracker.openwebtorrent.com/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[    4311ms] [ERROR] WebSocket connection to 'wss://tracker.btorrent.xyz/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1

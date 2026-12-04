@@ -29,7 +29,7 @@
 <div id="log">idle.</div>
 
 <script type="module">
-import { joinRoom } from 'https://esm.sh/trystero@0.23.0'
+import { joinRoom } from 'https://esm.sh/@trystero-p2p/torrent@0.23.0'
 import { Html5Qrcode } from 'https://esm.sh/html5-qrcode@2.3.8'
 
 const $ = (id) => document.getElementById(id)
@@ -54,8 +54,9 @@ $('stopScan').onclick = stopScan
 
 // --- ladder (browser: rung 7 = Trystero rendezvous, rung 8 = QR) ---
 function parse(token) {
-  const body = token.split(':')[1].split('.')[0]
-  return JSON.parse(decodeURIComponent(escape(atob(body.replace(/-/g,'+').replace(/_/g,'/')))))
+  let body = token.split(':')[1].split('.')[0].replace(/-/g,'+').replace(/_/g,'/')
+  while (body.length % 4) body += '='
+  return JSON.parse(decodeURIComponent(escape(atob(body))))
 }
 
 $('joinBtn').onclick = async () => {
@@ -64,10 +65,7 @@ $('joinBtn').onclick = async () => {
 let inv
   try { inv = parse(token) } catch { return log('bad token payload') }
   log('joining room ' + inv.app + '/' + inv.room + ' ...')
-  const room = joinRoom({ appId: inv.app }, inv.room, {
-    onJoinError: () => {},
-    relayUrls: ['wss://relay.damus.io','wss://nos.lol','wss://relay.nostr.band','wss://relay.snort.social'],
-  })
+  const room = joinRoom({ appId: inv.app }, inv.room, { onJoinError: () => {} })
   let done = false
   const t = setTimeout(() => { if (!done) { done = true; log('no peer within 20s (relay-only / try again)') ; room.leave() } }, 20000)
   room.onPeerJoin(({ peerId, userId }) => {

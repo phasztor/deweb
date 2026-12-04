@@ -1,0 +1,4 @@
+[    3940ms] [LOG] joining chaps.local/demo (LAN via laptop server) @ http://localhost:8097/:8
+[    4111ms] [LOG] offer sent, waiting for answer... @ http://localhost:8097/:8
+[    4586ms] [LOG] answer applied @ http://localhost:8097/:8
+[   24115ms] [LOG] no answer in 20s — is the host page open? @ http://localhost:8097/:8
