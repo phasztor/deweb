@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CHAPS — join</title>
+<style>
+  body { font-family: system-ui; max-width: 34rem; margin: 1.5rem auto; padding: 0 1rem; }
+  h1 { font-size: 1.4rem; }
+  textarea { width: 100%; height: 5rem; font-family: monospace; font-size: .8rem; }
+  button { padding: .6rem 1rem; font-size: 1rem; cursor: pointer; }
+  #log { white-space: pre-wrap; background: #f5f5f5; padding: .6rem; min-height: 3rem; font-size: .85rem; }
+  .row { display: flex; gap: .5rem; flex-wrap: wrap; align-items: center; }
+  #qr { width: 100%; max-width: 22rem; }
+</style>
+</head>
+<body>
+<h1>CHAPS — join a host</h1>
+<p>Paste the invite token, or scan the host's QR, then race the ladder (WebRTC in your browser).</p>
+
+<div class="row">
+  <button id="scanBtn">Scan QR</button>
+  <button id="joinBtn">Join</button>
+  <button id="stopScan" hidden>Stop scan</button>
+</div>
+<div id="qr"></div>
+
+<p><textarea id="token" placeholder="chaps:..."></textarea></p>
+<div id="log">idle.</div>
+
+<script type="module">
+import { joinRoom } from 'https://esm.sh/trystero@0.23.0'
+import { Html5Qrcode } from 'https://esm.sh/html5-qrcode@2.3.8'
+
+const $ = (id) => document.getElementById(id)
+const log = (m) => { $('log').textContent += '\n' + m; console.log(m) }
+let scan = null
+
+// --- QR scan ---
+$('scanBtn').onclick = async () => {
+  try {
+    scan = new Html5Qrcode('qr')
+    await scan.start({ facingMode: 'environment' }, { fps: 10, qrbox: 240 }, (text) => {
+      $('token').value = text
+      log('QR scanned: ' + text.slice(0, 24) + '...')
+      stopScan()
+    })
+    $('scanBtn').hidden = true; $('stopScan').hidden = false
+    log('scanning...')
+  } catch (e) { log('scan error: ' + e.message) }
+}
+function stopScan() { if (scan) scan.stop().catch(()=>{}); scan=null; $('scanBtn').hidden=false; $('stopScan').hidden=true }
+$('stopScan').onclick = stopScan
+
+// --- ladder (browser: rung 7 = Trystero rendezvous, rung 8 = QR) ---
+function parse(token) {
+  const body = token.split(':')[1].split('.')[0]
+  return JSON.parse(decodeURIComponent(escape(atob(body.replace(/-/g,'+').replace(/_/g,'/')))))
+}
+
+$('joinBtn').onclick = async () => {
+  const token = $('token').value.trim()
+  if (!token.startsWith('chaps:')) return log('bad token')
+let inv
+  try { inv = parse(token) } catch { return log('bad token payload') }
+  log('joining room ' + inv.app + '/' + inv.room + ' ...')
+  const room = joinRoom({ appId: inv.app }, inv.room, { onJoinError: () => {} })
+  let done = false
+  const t = setTimeout(() => { if (!done) { done = true; log('no peer within 20s (relay-only / try again)') ; room.leave() } }, 20000)
+  room.onPeerJoin(({ peerId, userId }) => {
+    if (done) return
+    done = true; clearTimeout(t)
+    log('CONNECTED via rung 7 (Trystero rendezvous) — peer ' + peerId + ' key ' + (userId||'').slice(0,16))
+    // stay connected; data channel is direct
+  })
+  room.onPeerLeave(({ peerId }) => log('peer left: ' + peerId))
+  // keep the page alive
+  window.addEventListener('beforeunload', () => room.leave())
+}
+</script>
+</body>
+</html>

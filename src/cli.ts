@@ -49,6 +49,17 @@ function cmdServe(port: number) {
       res.end(token)
       return
     }
+    if (url.pathname === '/qr') {
+      const { token } = createInvite({ app: 'chaps.local', room: 'demo', ttlSec: 3600 })
+      res.writeHead(200, { 'content-type': 'text/html' })
+      res.end(`<!doctype html><meta charset=utf-8><title>CHAPS QR</title>
+<script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+<body style="font-family:system-ui;text-align:center;margin:2rem">
+<h1>Scan this invite</h1><div id="q" style="display:inline-block"></div>
+<p style="font-size:.8rem;color:#666">open join.html on the phone → Scan QR</p>
+<script>new QRCode(document.getElementById('q'),{text:${JSON.stringify(token)},width:280,height:280})</script>`)
+      return
+    }
     // tiny trial page
     res.writeHead(200, { 'content-type': 'text/html' })
     res.end(`<!doctype html><meta charset=utf-8><title>CHAPS</title>
@@ -66,6 +77,7 @@ async function cmdHost(port: number) {
   room.onPeerJoin(({ peerId }: { peerId: string }) => console.error(`peer joined: ${peerId}`))
   console.log(token) // the invite to share
   console.error(`hosting room ${payload.app}/${payload.room} — share the token`)
+  cmdServe(port) // also serve /qr on this port for scanning
   // keep alive
   setInterval(() => {}, 1 << 30)
 }
