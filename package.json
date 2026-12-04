@@ -1,0 +1,23 @@
+{
+  "name": "chaps",
+  "version": "0.0.1",
+  "description": "CHAPS — serverless-first WebRTC/libp2p decentralised P2P network",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "tsx --test test/*.test.ts",
+    "build": "tsc",
+    "registry": "tsx scripts/gen-registry.ts",
+    "cli": "tsx src/cli.ts",
+    "serve": "tsx src/cli.ts serve",
+    "selftest": "tsx src/cli.ts selftest"
+  },
+  "dependencies": {
+    "trystero": "^0.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}

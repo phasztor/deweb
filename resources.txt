@@ -1,0 +1,366 @@
+https://gitlab.com/autonomi
+https://github.com/maidsafe-archive
+https://openlibernet.org/
+https://www.resilio.com/index.html
+https://sia.tech/#live-network
+https://www.storj.io/
+https://github.com/holybao/awesome-decentralized-storage
+https://docs.ipfs.tech/concepts/ipns/ (InterPlanetary name system. so should be useful)
+https://libp2p.io/ (P2P library)
+https://orbitdb.org/ (Also decentralised DB)
+https://gun.eco/ (graph DB specifically for decentralized; though does it integrate with self-healing, etc.?)
+https://developers.polkadot.com/apps/ (Seems kinda scummy and scammy honestly, but by principle of the 8th there can be connectivity to it)
+https://github.com/syncthing/syncthing/ (Very well worked out file syncing system. Could have good resources in regards to integrating it with the rclone concept on cloud provider connectivity
+               Actually one interesting idea from this in particular is syncing by order of file importance.)
+https://github.com/webtorrent/webtorrent (seems VERY good, could be basis)
+https://github.com/markqvist/reticulum (particular for the 1st/2nd layer of the OSI model: physical/data link layer)
+https://webrtc.googlesource.com/src (google's WebCRT source, used by webtorrent actually but important by itself as well)
+https://ssbc.github.io/ssb-db/
+https://github.com/bittorrent/libutp
+https://github.com/bittorrent/go-btfs (Filesystem associated to bittorrent project, but seems to have crypto stuff in this)
+https://github.com/ipfs (InterPlanetary File system, very important!)
+https://github.com/meshtastic/meshtastic (mesh network, in relation to Reticulum and IOS layer 1)
+https://github.com/RbtsEvrwhr-Riley/CellSol  (mesh network, in relation to Reticulum and IOS layer 1)
+https://github.com/sudomesh/disaster-radio (mesh network, in relation to Reticulum and IOS layer 1)
+https://github.com/meshcore-dev/meshcore (mesh network, in relation to Reticulum and IOS layer 1)
+https://github.com/tahoe-lafs/tahoe-lafs (very promising self-healing filesystem)
+https://en.wikipedia.org/wiki/Gnutella (one very early P2P network from GNU project)
+https://github.com/dat-ecosystem/dat (file format, but for very large data)
+https://dat-ecosystem.org/ (still DAT)
+https://github.com/HelloZeroNet/ZeroNet (hungarian-based decentralisation project, may be interesting? im not being patriotic, i swear!)
+https://openwrt.org (But of course. also for OSI layer 1... might as well include DeviWiki and TechInfoDepot... plus on their notes importantly devicecode)
+https://deviwiki.org (thousands of routers and their specifications, default gateway IPs, default logins... for OSI 3rd layer network setup)
+https://techinfodepot.shoutwiki.com (even moderner and more thorough and updated form of deviwiki)
+https://web.mit.edu/kerberos/ (for securities / authentication stuffs)
+https://github.com/cmusatyalab/coda (older FS project but i added it anyway, though from '87 so doesnt seem too promising... But on principle of intercompatible might as well exist)
+https://git.whamcloud.com (Lustre parallel FS.)
+https://github.com/lizardfs/lizardfs (Lizard FS)
+https://github.com/moosefs/moosefs (Moose FS)
+https://github.com/ThinkParQ/beegfs (Beeg FS)
+https://github.com/reverbrain/elliptics (Elliptics FS)
+https://github.com/ceph/ceph (for self-healing capability)
+https://en.wikipedia.org/wiki/Chord_(peer-to-peer) (Chord algorithm/method of P2P)
+https://en.wikipedia.org/wiki/Content-addressable_network (CAN article, in association with CAS. I definitely want there to be a major role of CAN component in the main CHAPS web.)
+https://en.wikipedia.org/wiki/Content-addressable_storage
+https://cl.snix.dev/q/status:open+-is:wip (For CAN components)
+https://github.com/perkeep/perkeep (might be useful because is a "set of components, protocols, methods for storage")
+https://en.wikipedia.org/wiki/XAM (related to CAN)
+https://en.wikipedia.org/wiki/Kademlia (Kademlia is its own thing and possibly one of the most relevantly applied decentralisation algorithms among the classic four)
+https://github.com/i2p/i2p.i2p (Most practical implementation of Kademlia and pretty cool, also because it protects from Sybil attacks)
+https://en.wikipedia.org/wiki/Koorde (Implementation of the Chord algorithm, and achieves a very slightly more optimal hop amount
+https://en.wikipedia.org/wiki/Mainline_DHT (The method of Kademlia over DHT that is used in particular by bittorrent.)
+https://en.wikipedia.org/wiki/Kad_network (Kademlia implementation)
+https://hypercore-protocol.github.io/new-website/ (Hypercore protocol. Dat file format / data managing project is also actually built with this, but seems very good and resilient so should be important. Has simple put/get concept.)
+https://github.com/telehash (Seems like decent decentralised protocol thing, but not sure what it exactly is)
+https://en.wikipedia.org/wiki/OverSim (Now this is something important to consider! We need a pretty good simulation system for the entire decentralised network to test various  conditions and situations to see resilience.)
+https://en.wikipedia.org/wiki/Pastry_(DHT) (similar to Chord)
+https://github.com/arvados/arvados (It is a decentralised thing but a bioinformatician decentralised thing, for big data. May be useful for the sake of being able to handle big data)
+https://github.com/gluster/glusterfs (Gluster FS, "create distributed storage in minutes", though it can only scale to petabytes)
+https://github.com/xtreemfs/xtreemfs (Distributed fault-tolerant FS, though particularly for wide area networks, plus apparently complete fault tolerance)
+https://en.wikipedia.org/wiki/Paxos_(computer_science) ("Paxos is a family of protocols for solving consensus in a network of unreliable or fallible processors")
+https://github.com/hyphanet/fred (Hyphanet, and the FRED freenet reference daemon. also called Freenet, but then this is the old one.)
+https://github.com/freenet/web  (Ian Clarke's freenet. Seems pretty good actually.)
+https://scuttlebutt.nz (P2P social media protocol, apparently made very human-like and natural... Honestly doesn't feel like it...)
+https://en.wikipedia.org/wiki/GNUnet (NOT gnutella. Seems pretty good because it supports communication across quite a few protocols, and has some of its own Kademlia with a mesh network.
+https://en.wikipedia.org/wiki/Uniform_Resource_Identifier (an RFC for web identification. Regarding naming conventions, maybe useful along to IPNS.)
+https://git.jami.net/savoirfairelinux (some kind of free encrypted p2p sort of videocommunications thing. Might be useful for that in particular.)
+https://github.com/TokTok/c-toxcore (P2P messaging and telecommunicating protocol with encryption)
+https://libsodium.gitbook.io/doc (A strong encryption module. Predecessor to "NaCl".)
+https://github.com/RetroShare (Friend-to-friend (F2F) decentralised fiie sharing platform. Dude you are sooo retro.)
+https://sourceforge.net/projects/waste/ (F2F/P2P decentralised communications, referred to as darkweb territory??)
+https://github.com/9001/copyparty (im pretty sure this is an important mention on the note of achieving intercompatibility. Copyparty has been shown intercompatible for an extensive lot of devices and software / OS versions and types, even if maybe its just for a sort of show-off as a marketing tactic for people who hobby-level work on this implementing it in as many places as they can... But still maybe there is something so learn here.)
+https://github.com/openssh/openssh-portable/ (i guess this is useful because it is very secure.)
+https://www.torproject.org (Honourable mention of course for TOR’s protocol)
+https://github.com/kwonalbert/riffle (Tor complementary to solve Tor’s major problems)
+https://github.com/urbit/urbit (P2P thingy for anonymousness akin to Tor)
+https://github.com/i2p/i2p.syndie (system used by I2P, freenet, and Tor as well for distributed forums)
+https://github.com/solid (some decentralising project and intitiative that seems promising so might have good capabilities and resources)
+https://github.com/miguelfreitas/twister-core (decentralised microblogger)
+https://indieweb.org (Personalised „non-corporate” web, mainly resources but the microformats resource also notable below)
+https://indiewebify.me (Thing for verifying indiewebness of a site)
+https://microformats.org (MIcroformats specification)
+https://webmention.io (Webmention.)
+https://indieauth.net (Seemingly cool thing that seems to be on about universal sign in capabilities to any page from when one has signed in to one single page)
+https://indieweb.org/Micropub (micropub and the micropub W3C recommendation/specification. )
+https://indieweb.org/POSSE (POSSE might be a good concept to apply on the Chaps decentralised web, especially since people would not immediately want to dissociate from all social media because they are simply like that and can’t help it even if they tried and it’s not their fault when big corpo tricked them into tripping on their addictions. But the points raised are good. You can still share to social medias so your friends know whats up.)
+https://indieweb.org/ActivityPub (Activitypub of course. This will be VERY important!)
+https://indieweb.org/WebSub (Not sure what it is but it is a W3C recommendation and relevant for indieweb. Look at this later please.)
+https://indieweb.org/OStatus (Seems to be aggregate of decentralised social networking technologies proposed by W3C)
+https://github.com/snarfed/bridgy („Connects your website to social media” Relevant for the POSSE concept)
+https://indieweb.org/projects (Indieweb static site building projects for users.)
+
+https://github.com/slskd/slskd (P2P file sharing tool. Very good from experience so may be useful.)
+https://dn42.dev/Home (Advanced non-NATted P2P decentralised VPN
+https://github.com/ntop/n2n (P2P VPN)
+https://en.wikipedia.org/wiki/Netsukuku (P2P routing)
+https://en.wikipedia.org/wiki/B.A.T.M.A.N. (network protocol by Freifunk initiative)
+https://en.wikipedia.org/wiki/Optimized_Link_State_Routing_Protocol (The OSLR protocol for mobile ad hoc networks)
+https://en.wikipedia.org/wiki/P2PRIV (Some polish decentralisation protocol)
+https://github.com/BiglySoftware/BiglyBT (Bittorrent fork with promising features and capabilities)
+
+
+National decentralised wireless community networks:
+https://freifunk.net (German)
+https://en.wikipedia.org/wiki/Guifi.net (Catalonian in spain)
+https://en.wikipedia.org/wiki/NYC_Mesh (nyc)
+https://dd-wrt.com (Kind of like OpenWRT)
+https://github.com/aethereans/aether-app (P2P app)
+https://github.com/mafintosh/airpaste (Airplay-like universal 1-1 local network file share?)
+https://github.com/berty/berty (P2P messaging app)
+https://github.com/permissionlesstech/bitchat (overBLE mesh chat)
+https://wiki.bitmessage.org/ (P2P communication protocol)
+https://github.com/guerrerocarlos/CacheP2P (P2P cache system mainly for webtorrent)
+https://github.com/schollz/croc (mostly serverless (except for fallback), direct P2P file transfer with unique encryption protocol)
+https://github.com/cpl/cryptor (overlay P2P network. What does overlay even mean?)
+https://github.com/balzack/databag (interesting P2P federated messenger app)
+https://github.com/n0-computer/dumbpipe (takes care of hole punching and NAT for establishing connection between two machines so actually IMPORTANT!!!!!!!!!)
+https://github.com/friendica/friendica (decently links to activitypub platforms (Mastodon, etc.) and some more (RSS, etc.))
+https://handshake.org/ („decentralised naming and certificate authority”)
+https://github.com/number571/go-peer (nice go library for implementing complete decentralised application and has useful libraries involved)
+https://github.com/number571/hidden-lake („Anonymous F2F network based on the QB-problem & GP/12 protocol stack. Uses post-quantum cryptographic algorithms: ML-KEM, ML-DSA”)
+https://github.com/webtorrent/instant.io (streaming file transfer over webtorrent)
+https://github.com/zerotier/lf (Fully decentralised key value pair store)
+https://github.com/meshbird/meshbird (open-source cloud-native multi-region multi-cloud distributed private networking.... What?)
+https://github.com/clostra/newnode (decentralised CDN)
+https://github.com/tomoko-dev9/nntpchan (imageboard using NNTP protocol)
+https://github.com/attic-labs/noms (decentralised database working similar to git version control)
+https://github.com/nostr-protocol/nostr („notes and other stuff transmitted by relays”, and apparently decentralised twitter)
+https://github.com/onionshare/onionshare (file share over Tor)
+https://pleroma.social/ (generic decentralised social media interactor for mastodon and others )
+https://github.com/qaul/qaul.net (internet independent wireless communication app)
+https://secushare.org/ („new internet stack”)
+https://radicle.dev/ (decentralised git thing)
+https://github.com/jaywink/socialhome (nice user page creation thing.)
+https://github.com/steveseguin/vdo.ninja (p2p video (e.g streaming))
+https://github.com/mafintosh/webcat (cool WebRTC thing for authentication with github and signalhub (see below) for a P2P pipe)
+https://github.com/mafintosh/signalhub (Simple signalling server that can be used to coordinate handshaking with webrtc or other fun stuff.)
+https://yacy.net/ (self-made, decentralised, P2P search engine)
+https://github.com/m-ld/m-ld-spec ( m-ld is a decentralised live information sharing component, CRDTs (Conflict-Free Replicated Data Types).)
+https://okturtles.org/ (set of decentralised technologies... Plus there is some turtle decentralised protocol i think)
+https://github.com/MVP-Labs/data-token (
+https://github.com/IBM/ipfs-social-proof (verify and create identities across decentralised iPFS securely)
+https://github.com/perlin-network/noise (decent Go library for decentralised P2P)
+
+
+https://github.com/estebanrfp/gdb (GenosDB, uses OPFS (some low level browser-permitted memory access), and decentralised trust model with lots of features)
+https://libp2p.io/docs/quic/ (QUIC is a new transport protocol that provides an always-encrypted, stream-multiplexed connection built on top of UDP. Learn about QUIC and how it is used in libp2p.)
+https://libp2p.io/docs/webtransport/ (WebTransport which is websocket but using quic)
+https://github.com/dmotz/trystero (good p2p webrtc implementation but still has a server relay to identitfy users)
+https://github.com/jeremyckahn/chitchatter (decent webrtc p2p implementation)
+
+
+https://fromsmash.com (Not decentralised or anything; But I really like the interface of this one, where its like the shazam button but for file sharing. Maybe something can be drawn from this... It is quite intuitive actually.)
+
+
+
+Node libraries for some of the aforementioned technologies:
+https://github.com/bitpay/bitcore-lib - JavaScript Bitcoin library for Node.js and the browser.
+https://github.com/kadtools/kad - Kademlia distributed hash table library for Node.js and the browser.
+https://github.com/indutny/elliptic - Fast elliptic-curve cryptography for Node.js and the browser.
+https://github.com/ipfs/js-ipfs - IPFS library for Node.js and the browser.
+https://github.com/joehand/dat-js (JS library for intracting with Dat)
+https://www.cs.cornell.edu/lorenzo/papers/sosp05.pdf  (Byzantine Altruistic Rational model)
+https://github.com/filebase (Firebase but decentralised project)
+https://github.com/polybase (Also firebase decentralised)
+https://github.com/jondashkyle/soundcloud-archiver (soundcloud archiver oriented toward the decentralised web, specifically unto Dat)
+https://github.com/mafintosh/airswarm (Network swarm that automagically discovers other peers on the network using multicast dns)
+https://github.com/webtorrent/bittorrent-dht (bittorrent dht written be webtorrent organisation for JS use)
+https://github.com/webtorrent/bittorrent-protocol (webtorrent-written bittorrent wire protocol)
+https://github.com/bitpay/bitcore (Bitcore which is bitcoin and cryptocurrency but seems potentially useful)
+https://github.com/webtorrent/bittorrent-tracker (bittorrent client and server implementation by webtorrent)
+https://github.com/watson/bonjour (bonjour JS implementation for publishing on local network and discovering with multicast DNS
+https://github.com/thibauts/node-castv2 (implementation of Chromecast CASTV2 protocol, cna be used for
+https://github.com/holepunchto/dht-rpc (RPC calls on kad DHT)
+https://github.com/mafintosh/dns-discovery (decentralised peer discovery also thru multicast DNS. What is multicast dns???)
+https://github.com/tristanls/k-bucket (Kad DHT but with k-bucket)
+https://github.com/mafintosh/k-rpc (Kad DHT rpc but k-rpc)
+https://github.com/agnat/node_mdns (multicast DNS discovery)
+https://github.com/mafintosh/multicast-dns (low-level multicast DNS)
+https://github.com/mafintosh/peervision (live p2p streaming protocol)
+https://github.com/mafintosh/polo (multicast DNS but needs no association to Bonjour)
+https://github.com/watson/rtsp-server (module for creating RTSP real time streaming protocol Servers)
+https://github.com/mafintosh/utp-native (libutp bindings in JS)
+https://github.com/watson/airplay-server (jS airplay server)
+https://github.com/mafintosh/discovery-swarm (using https://github.com/dat-ecosystem-archive/discovery-channel to connect to peers)
+https://github.com/mafintosh/etcdjs (etcd jS implementation)
+https://github.com/etcd-io/etcd (reliable key-value store but this is Go)
+https://github.com/watson/geocode-wifi (latitude and longitude from wifi)
+https://github.com/mafintosh/hash-to-port (hash value to port)
+https://github.com/holepunchto/hyperdb (P2P database and has local indexing)
+https://github.com/webtorrent/magnet-uri (URI implementation and uses https://github.com/browserify/browserify#usage)
+https://github.com/samchon/mutex (mutex server (is what?) using websockets)
+https://github.com/mafintosh/network-address (gets network address, may be useful for OSI layer 1/2 autoconfiguration)
+https://github.com/watson/rtsp-stream A transport agnostic RTSP serial multiplexer module for Node.
+https://github.com/feross/simple-peer Nice node js p2P framework
+https://github.com/feross/simple-websocket Simple, EventEmitter API for WebSockets
+https://github.com/webtorrent/torrent-discovery (bundle of bittorrent-tracker, bittorrent-dht, bittorrent-lsd)
+https://github.com/mafintosh/torrent-stream (streaming torrent engine in use by https://github.com/mafintosh/peerflix)
+https://github.com/mafintosh/blecat (1-1 pipe over BLE)
+https://github.com/max-mapper/dhtkv (keyvalue data on mainline DHT)
+https://github.com/mafintosh/hyperpipe (input output pipe e.g https://github.com/joehand/hypertweet)
+https://github.com/mafintosh/hypervision (p2p video streaming over hypercore and hyperdiscovery)
+https://github.com/hyperswarm/replicator (current hyperswarm replicator)
+https://github.com/dat-ecosystem-archive/hyperdiscovery (hyperswarm replicator but old)
+https://github.com/watson/ipp-printer (printer on network with node JS only, version 1.1 of IPP (internet printing protocol)
+https://github.com/mafintosh/peervisionary (airsawrm and peervision for stream)
+https://github.com/mafintosh/signalhub (coordinates handshaking with webRTC, etc.)
+https://github.com/mafintosh/torrent-mount (seems pretty useful because its magnet/torrent mount to FS so useful alongside to modified rclone)
+https://github.com/watson/wifi-triangulate (also location finding from wifi)
+https://github.com/dat-ecosystem-archive/hypercloud/tree/master/docs (i thought it was gonna be actually the cloud provider connector but for decentralised P2P but it isnt)
+https://github.com/beakerbrowser/hashbase (Hashbase provides cloud-like client for Dat)
+https://github.com/joehand/dat-now (live syncing and version websites over Dat)
+https://github.com/dat-ecosystem-archive/multidat (multiple dat instance manager)
+https://github.com/dat-ecosystem-archive/multidrive (multiple hyperdrives on the same machine)
+https://github.com/genderev/assassin (decentralised database that uses background threads in JS to do its thing faster but it does it then in browser only)
+https://github.com/dat-ecosystem-archive/hyperdrive-http (hyperdrive over http protocol)
+https://github.com/mafintosh/hypercore-archiver (archive hypercore)
+https://github.com/beakerbrowser/homebase (personal webpage administration over hypercore)
+https://github.com/tom-james-watson/dat-cp (SCP file sharing but over Dat)
+https://github.com/mafintosh/hyperirc (iRC)
+https://github.com/elifesciences/lens (nice viewer)
+https://github.com/sciencefair-land/sciencefair#technical-details (decentralised implementation of above viewer)
+https://github.com/AnantSingh1510/PeerCDN (P2P CDN (nice graphics))
+https://github.com/Tribler/tribler/wiki/Anonymous-Downloading-and-Streaming-specifications (Tribler’s custom bittorrent implementation with custo Tor-like specification)
+https://github.com/kern/filepizza (Smash file transfer P2P open source implementation)
+https://github.com/BrendanBenshoof/sneakernet (decentralised networking thing)
+
+
+
+
+https://github.com/kgryte/awesome-peer-to-peer
+https://github.com/croqaz/awesome-decentr alized
+
+·	https://github.com/retrohacker/awesome-p2p
+·	https://github.com/Kikobeats/awesome-network-js
+·	https://github.com/steve-vincent/awesome-decentralized
+·	https://github.com/gdamdam/awesome-decentralized-web
+·	https://redecentralize.github.io/alternative-internet
+·	https://github.com/openblockchains/awesome-blockchains
+https://github.com/clkao/awesome-dat
+https://github.com/ipfs/awesome-ipfs
+https://github.com/Kikobeats/awesome-network-js
+https://github.com/DiegoRBaquero/awesome-webtorrent-clones
+https://github.com/brandonhimpfen/awesome-decentralized-systems?ref=brandonhimpfen.com
+https://github.com/recallnet/awesome-decentralized-database
+https://web.archive.org/web/20181228005033/http://decentralizedweb.net/
+https://github.com/gdamdam/awesome-decentralized-web
+https://gist.github.com/marciol/6c381b45c469108ad079
+https://web.archive.org/web/20190716181156/http://protocol.ai/blog/why-is-decentralized-critical/
+https://web.archive.org/web/20190716181502/http://protocol.ai/blog/filecoin-proof-of-replication-power-fault-tolerance-research-roadmap/
+https://github.com/ipld/ipld (useful on interoperability)
+https://github.com/multiformats (i dont know what this is exactly good for)
+https://github.com/saft-project/saft/blob/master/SAFT%20Project%20Whitepaper.md
+
+
+
+
+
+
+
+
+https://en.wikipedia.org/wiki/UPnP (UPnP)
+https://en.wikipedia.org/wiki/NAT_Port_Mapping_Protocol (NAT port mapping)
+https://en.wikipedia.org/wiki/Traversal_Using_Relays_around_NAT
+https://en.wikipedia.org/wiki/STUN (stun)
+https://en.wikipedia.org/wiki/Application-level_gateway (ALG)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(semi-related, this is for figuring out where and how to pass router configuration for various completely different router models and brands and devices: https://github.com/pr0v3rbs/FirmAE)
+
+i want to design a public content distribution system yes but also possibly with capabilities with IPFS and other p2p systems benefits alike but webtorrent's developed intercompatibility integrating webRTC's ICE as well and i.e have IPFS capabilities like https://github.com/ipfs/boxo/tree/main/chunker chunking mechanism that compresses aggregate data over time
+You can combine WebRTC's zero-config ICE transport, WebTorrent's hybrid swarm fallback, and IPFS's content-defined chunking (CDC) into a unified architecture—typically built on top of libp2p or a custom Hybrid Content-Addressed Swarm.
+1. Why IPFS's boxo/chunker Solves Aggregate Data Bloat
+In standard BitTorrent/WebTorrent, files are sliced into fixed-size chunks (e.g., 256 KB). If you insert 1 byte at the beginning of a 1 GB file, every subsequent chunk shifts and gets a completely new hash—forcing the swarm to re-download the entire 1 GB.
+IPFS's boxo/chunker (rabin.go and buzhash.go) uses Content-Defined Chunking (CDC) via rolling hashes:
+·	Boundary Detection: Instead of cutting every N bytes, a sliding window (Rabin fingerprinting or Buzhash) scans byte patterns and triggers a chunk split only when the rolling hash matches a specific bitmask.
+·	Aggregate Compression (Deduplication): If you publish version 2 of a dataset, software release, or media archive with edits in the middle, only the modified chunks produce new Content Identifiers (CIDs). All unchanged chunks keep their exact CIDs and are deduplicated across the entire network—compressing aggregate storage and bandwidth over time.
+·	Merkle DAG Structure: Chunks are linked into a Directed Acyclic Graph (UnixFS), allowing peers to fetch specific byte ranges or sub-directories without downloading an entire archive.
+2. Reference Architecture: Merging WebRTC ICE + WebTorrent Hybrid + IPFS
+Rather than building from scratch, the cleanest way to achieve all three capabilities is using Helia (JS IPFS) or Kubo (Go IPFS) backed by libp2p, paired with HTTP/WebTorrent fallback layers:
+3. How to Handle the 15–20% NAT Gap Without Paying for TURN
+If you use libp2p's WebRTC implementation alongside IPFS, you get an even stronger NAT-traversal model than standard WebTorrent:
+1.	Browser-to-Server (WebRTC via certhash): Browsers can connect directly to public Go/Rust/Node hybrid nodes over WebRTC without even needing a signaling server, because the server's TLS certificate hash is embedded directly inside its multiaddr (/ip4/.../udp/.../webrtc-direct/certhash/...).
+2.	Browser-to-Browser (Circuit Relay + DCUtR): When two browsers want to exchange chunks, they exchange ICE candidates over a lightweight relay node and attempt UDP hole-punching.
+3.	HTTP Block Fallback (@helia/http / Trustless Gateways): Just like WebTorrent's urlList Web Seeds, Helia/IPFS clients can fetch raw CID blocks (application/vnd.ipld.raw) over standard HTTPS from any CDN or S3 bucket whenever P2P peers are unreachable—guaranteeing 100% delivery with near-zero server CPU.
+4. Practical Design Trade-offs to Watch
+·	Chunk Size Tuning: When configuring Buzhash or Rabin chunking, set your average chunk size between 64 KB and 256 KB. Smaller chunks (e.g., 4 KB) maximize deduplication across versions, but create massive Merkle DAG overhead and high Bitswap "want-list" chatter over WebRTC DataChannels.
+·	WebTorrent Interoperability: If you specifically need existing WebTorrent clients (which use SHA-1 infohashes and fixed piece sizes) to join the exact same swarm as IPFS clients (which use SHA-256 CIDs and CDC), you must run a dual-manifest bridge on your hybrid seeders—serving the raw file over HTTP Web Seeds for WebTorrent while indexing the same underlying blocks into an IPFS blockstore for CDC deduplication.
+Which runtime stack are you planning to use (Browser JS/TypeScript, Go, or Rust), and do you need strict protocol compatibility with existing WebTorrent swarms or just WebTorrent's hybrid architectural pattern? Knowing this will let me outline the exact libraries and node setup.
+
+
+
+
+ON near-optimality of compression
+
+
+Pushing enwik9 below 85 MB (under 0.68 bits per byte, shaving at least 4 MB off ex-girlfriend 2.0’s 88.98 MB record) requires solving the Minimum Description Length (MDL) bottleneck: extracting deeper semantic and structural predictions without paying an equal or larger penalty in stored model weights.
+Based on current information-theoretic limits and frontier compression research, breaking the 85 MB barrier hinges on five specific architectural breakthroughs:
+1. Sub-Byte / Continuous-Latent Tokenization Without Boundary Friction
+Current Transformer compressors (cmix-neif, ex-girlfriend 2.0, tufazip) either run at the raw byte level (expensive context length, slow) or use fixed BPE/word vocabularies (creating "token-boundary" entropy spikes where a byte-level context mixer and a subword Transformer disagree).
+·	The Breakthrough: Byte-Latent Transformers (BLT) or hierarchical byte-to-concept predictors with dynamic, entropy-guided patching. Instead of rigid BPE merges, the network dynamically groups low-entropy spans (common words, MediaWiki templates) into single latent vectors while allocating full compute to high-entropy transitions (proper nouns, numbers, dates), seamlessly fusing with byte-level PAQ/cmix context mixers at every byte position.
+2. True Multi-Epoch MDL Weight Compression & Low-Rank Online Adaptation
+Right now, ex-girlfriend 2.0 embeds quantized static Transformer weights, while tufazip starts from a tiny 4.33 MB seed and trains online from scratch. Both leave massive bits on the table: static weights cannot absorb new facts discovered mid-file, while online-only weights waste the first 200 MB of enwik9 learning basic English grammar.
+·	The Breakthrough: Hybrid MDL-Regularized Priors + Low-Rank Test-Time Training (TTT / LoRA-stream).
+o	Train a compact foundation prior using Differentiable Rate-Distortion Optimization (penalizing the exact entropy-coded bit-length of every weight via scalar/vector quantization during training).
+o	Pair that static prior with ultra-fast online updates (such as Test-Time Training layers, DeltaNet, or streaming LoRA adapters) that absorb newly introduced Wikipedia entities, dates, and article templates in real time without needing to store them in the static weights.
+3. Document-Level Semantic Graph & Coreference Conditioning
+ex-girlfriend 2.0 reorders Wikipedia articles by topic similarity (new_article_order) and uses semantic retrieval caches, which helps—but the Transformer still treats enwik9 largely as a flat 1D token stream with a limited context window.
+·	The Breakthrough: Entity-Centric Memory & Cross-Article Retrieval-Augmented Prediction.
+o	Wikipedia is a dense knowledge graph disguised as XML. When Article A defines an entity, infobox, or geographical region, an architecture with a compressed episodic key-value memory (or non-parametric kNN-LM datastore built strictly from already-decoded articles) can retrieve exact facts, spelling variations, and infobox schemas across hundreds of megabytes of distance—driving the Hilberg "world-learning" penalty (\(An^{\beta }\)) closer to its theoretical minimum.
+4. Structured MediaWiki & Schema-Aware Grammar Decomposition
+Even after heavy preprocessing, enwik9 contains massive structural redundancy in XML tags, timestamps, contributor usernames, IP addresses, revision IDs, and nested {{infobox}} / [[category]] syntax.
+·	The Breakthrough: Reversible AST / Grammar-Guided Neural Coding. Instead of asking a general neural network to predict raw syntax characters (|, =, [[, {{), a reversible parser decomposes MediaWiki markup into typed channels (structure tree, template keys, free-text values, metadata deltas). Each channel is predicted by a specialized lightweight model conditioned on the parsed tree state, eliminating syntax overhead completely.
+5. Second-Order / Meta-Probability Ensembling (Neural + Classical Fusion)
+In ex-girlfriend 2.0 and cmix-neif, the Transformer’s output probabilities are fed into cmix’s mixer network alongside hundreds of classical statistical models (PPM, match models, LSTM, word models). However, neural networks and PAQ-style context mixers fail in systematically different ways (neural models get overconfident on rare strings; classical match models memorize exact substrings instantly).
+·	The Breakthrough: Context-Dependent Bayesian Model Averaging / Meta-Mixer. A deeper meta-predictor that explicitly tracks each sub-model’s recent local calibration error and context novelty—shifting probability mass instantaneously to exact-match/PPM models when an unseen proper noun or template repeats, and back to the Transformer on novel prose.
+Summary: Where the ~4+ MB Savings Would Come From
+Combining just two or three of these—especially MDL-compressed priors paired with online Test-Time Training and causal cross-article memory—would realistically push enwik9 into the 82–84 MB range.
+
+
+ON implementing near-limit compression + aggregate data compression from learned model on a p2p decentralised network
+Transitioning a frontier neural compressor (which learns across an aggregated dataset) into a decentralized storage network (like IPFS, Filecoin, Arweave, or a custom P2P DHT) introduces a fundamental conflict: maximal compression relies on global shared context, whereas decentralized networks rely on independent, parallel, and trustless shards.
+To achieve near-maximal, aggregate-trained compression across a decentralized network without making every node download the entire network’s history just to decompress a single file, you must decouple Model Training (Global Consensus) from Entropy Coding (Local Execution).
+1. The Core Bottleneck: Why tufazip Breaks on a P2P Network
+If you used a pure streaming online learner (tufazip style) across a decentralized network:
+·	Sequential Dependency Chain: File #1,000,000 could only be decompressed after downloading and running backpropagation over Files #1 through #999,999 in exact chronological order.
+·	Non-Determinism Across Hardware: Floating-point GPU math differs slightly across NVIDIA, AMD, and Apple Silicon chips. A single rounding divergence in an online weight update ruins the arithmetic coder and corrupts every subsequent file in the network.
+2. The Solution: Epoch-Versioned Foundation Models + Content-Addressed Shards
+Instead of continuous sequential state, a decentralized maximal-compression network uses Frozen Versioned Priors (Models) + Local Differential Compression:
+Step 1: Canonical Unpacking & Modality Routing at the Edge
+Before any data enters the network, the uploading client runs a deterministic canonicalizer:
+·	Unpacks nested containers (.zip, .docx, .pdf), transcodes .jpg to JPEG XL, converts audio to raw PCM, and strips non-deterministic metadata.
+·	Splits the payload into modality-typed chunks (Text/Code, Tabular/Logs, Raw Image, Raw Audio, Binary) using Content-Defined Chunking (CDC).
+Step 2: Content-Addressed Model Registry (The "Aggregate Brain")
+The network maintains a decentralized registry of versioned, deterministic neural predictor models (one per modality, e.g., Text-Transformer-v4, Image-LIC-v2), stored on the network itself and identified by their cryptographic hash (Model_CID).
+·	How Aggregate Learning Happens: Instead of every upload mutating the live model, storage/compute nodes periodically run Federated Learning or Proof-of-Useful-Work (PoUW) training epochs over newly uploaded public data (or anonymized gradients/codebooks) to produce Model_v(N+1).
+·	Rate-Distortion Gatekeeper: A new model version Model_v(N+1) is only accepted by network consensus if its net aggregate savings across a validation epoch exceeds its own byte size (\(\Delta \text{Compressed Data} > \text{Size}(\text{Model}_{v(N+1)})\)).
+Step 3: Self-Contained Independent Compression & Retrieval
+When a user uploads File X during Epoch N:
+1.	Compression: The client fetches Model_vN (cached locally by active nodes), feeds File X through Model_vN using deterministic fixed-point / integer-quantized inference (preventing cross-GPU floating-point drift), and encodes the probability stream via rANS / Arithmetic Coding.
+2.	Storage: The network stores the tiny compressed payload tagged with [Model_CID, Canonicalizer_Version, rANS_Stream].
+3.	Retrieval (O(1) Random Access): To retrieve File X, a node only needs Model_vN and File X’s compressed blob—zero dependency on any other user’s files. Because Model_vN was trained on the network's aggregate dataset, File X still gets the full benefit of global cross-dataset learning.
+3. Handling Private Data & Ultra-Dense Local Clusters
+What if users upload private encrypted data or massive personal collections (e.g., 500 GB of private genomic data or proprietary logs) that shouldn't be used to train the public network model?
+4. Major Engineering Hurdles to Solve
+4.	Model Bloat vs. Storage Amortization: Every active model version (v1, v2, v3...) must remain pinned on the network as long as any file compressed with it exists—unless background storage nodes earn incentives to re-compress old blobs from Model_v1 to Model_v2 during idle cycles.
+5.	Compute Verification (Asymmetric Cost): Compression is heavy (running a neural forward pass), whereas decompression is identical in compute cost for autoregressive models. In a decentralized network, nodes storing compressed data must prove they haven't corrupted it—which is solved cleanly because cryptographic hashes (CID) verify the compressed rANS payload directly without needing to run the neural network during storage proofs.
+
+
+
+

@@ -1,0 +1,242 @@
+200	https://cl.snix.dev/q/status:open+-is:wip	
+200	https://dat-ecosystem.org/	dat-ecosystem
+200	https://dd-wrt.com	Making sure you&#39;re not a bot!
+200	https://developers.polkadot.com/apps/	Apps | Build on Polkadot
+ERR	https://deviwiki.org	<urlopen error [Errno 8] nodename nor servname provided, or not known>
+200	https://dn42.dev/Home	Home
+200	https://docs.ipfs.tech/concepts/ipns/	IPNS (InterPlanetary Name System) | IPFS Docs
+ERR	https://en.wikipedia.org/wiki/Application-level_gateway	HTTP Error 429: We suspect this request is automated: if so, please respect our 
+ERR	https://en.wikipedia.org/wiki/B.A.T.M.A.N	HTTP Error 429: We suspect this request is automated: if so, please respect our 
+ERR	https://en.wikipedia.org/wiki/Chord_(peer-to-peer	HTTP Error 429: We suspect this request is automated: if so, please respect our 
+ERR	https://en.wikipedia.org/wiki/Content-addressable_network	HTTP Error 429: We suspect this request is automated: if so, please respect our 
+ERR	https://en.wikipedia.org/wiki/Content-addressable_storage	HTTP Error 429: We suspect this request is automated: if so, please respect our 
+200	https://en.wikipedia.org/wiki/GNUnet	GNUnet - Wikipedia
+ERR	https://en.wikipedia.org/wiki/Gnutella	HTTP Error 429: We suspect this request is automated: if so, please respect our 
+ERR	https://en.wikipedia.org/wiki/Guifi.net	HTTP Error 429: We suspect this request is automated: if so, please respect our 
+ERR	https://en.wikipedia.org/wiki/Kad_network	HTTP Error 429: We suspect this request is automated: if so, please respect our 
+ERR	https://en.wikipedia.org/wiki/Kademlia	HTTP Error 429: We suspect this request is automated: if so, please respect our 
+ERR	https://en.wikipedia.org/wiki/Koorde	HTTP Error 429: We suspect this request is automated: if so, please respect our 
+200	https://en.wikipedia.org/wiki/Mainline_DHT	Mainline DHT - Wikipedia
+ERR	https://en.wikipedia.org/wiki/NAT_Port_Mapping_Protocol	HTTP Error 429: We suspect this request is automated: if so, please respect our 
+ERR	https://en.wikipedia.org/wiki/Netsukuku	HTTP Error 429: We suspect this request is automated: if so, please respect our 
+ERR	https://en.wikipedia.org/wiki/NYC_Mesh	HTTP Error 429: We suspect this request is automated: if so, please respect our 
+ERR	https://en.wikipedia.org/wiki/Optimized_Link_State_Routing_Protocol	HTTP Error 429: We suspect this request is automated: if so, please respect our 
+ERR	https://en.wikipedia.org/wiki/OverSim	HTTP Error 429: We suspect this request is automated: if so, please respect our 
+ERR	https://en.wikipedia.org/wiki/P2PRIV	HTTP Error 429: We suspect this request is automated: if so, please respect our 
+ERR	https://en.wikipedia.org/wiki/Pastry_(DHT	HTTP Error 429: We suspect this request is automated: if so, please respect our 
+ERR	https://en.wikipedia.org/wiki/Paxos_(computer_science	HTTP Error 429: We suspect this request is automated: if so, please respect our 
+200	https://en.wikipedia.org/wiki/STUN	STUN - Wikipedia
+ERR	https://en.wikipedia.org/wiki/Traversal_Using_Relays_around_NAT	HTTP Error 429: We suspect this request is automated: if so, please respect our 
+200	https://en.wikipedia.org/wiki/Uniform_Resource_Identifier	Uniform Resource Identifier - Wikipedia
+ERR	https://en.wikipedia.org/wiki/UPnP	HTTP Error 429: We suspect this request is automated: if so, please respect our 
+ERR	https://en.wikipedia.org/wiki/XAM	HTTP Error 429: We suspect this request is automated: if so, please respect our 
+200	https://freifunk.net	freifunk.net - Freifunk steht für freie Kommunikation in digitalen Datennetzen
+200	https://fromsmash.com	Smash | Send Large Files Online – Free, Secure &amp; Unlimited
+200	https://gist.github.com/marciol/6c381b45c469108ad079	A collection of peer-to-peer decentralized projects. · GitHub
+200	https://git.jami.net/savoirfairelinux	Making sure you&#39;re not a bot!
+ERR	https://git.whamcloud.com	HTTP Error 403: Forbidden
+200	https://github.com/9001/copyparty	GitHub - 9001/copyparty: Portable file server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, TFTP, zeroconf, media indexer, t
+200	https://github.com/aethereans/aether-app	GitHub - aethereans/aether-app: Aether client app with bundled front-end and P2P back-end · GitHub
+200	https://github.com/agnat/node_mdns	GitHub - agnat/node_mdns: mdns/zeroconf/bonjour service discovery add-on for node.js · GitHub
+200	https://github.com/AnantSingh1510/PeerCDN	GitHub - AnantSingh1510/PeerCDN: A peer-to-peer content delivery network that distributes files by allowing clients to share cached chunks w
+200	https://github.com/arvados/arvados	GitHub - arvados/arvados: An open source platform for managing and analyzing biomedical big data · GitHub
+200	https://github.com/attic-labs/noms	GitHub - attic-labs/noms: The versioned, forkable, syncable database · GitHub
+200	https://github.com/balzack/databag	GitHub - balzack/databag: fast &amp; lightweight self-hosted messenger · GitHub
+200	https://github.com/beakerbrowser/hashbase	GitHub - beakerbrowser/hashbase: A Dat-hosting service for multiple users · GitHub
+200	https://github.com/beakerbrowser/homebase	GitHub - beakerbrowser/homebase: Self-deployable tool for hosting hyper:// websites · GitHub
+200	https://github.com/berty/berty	GitHub - berty/berty: Berty is a secure peer-to-peer messaging app that works with or without internet access, cellular data or trust in the
+200	https://github.com/BiglySoftware/BiglyBT	GitHub - BiglySoftware/BiglyBT: Feature-filled Bittorrent client based on the Azureus open source project · GitHub
+200	https://github.com/bitpay/bitcore	GitHub - bitpay/bitcore: A full stack for bitcoin and blockchain-based applications · GitHub
+200	https://github.com/bitpay/bitcore-lib	GitHub - bitpay/bitcore-lib: A pure and powerful JavaScript Bitcoin library · GitHub
+200	https://github.com/bittorrent/go-btfs	GitHub - bittorrent/go-btfs: BTFS - The First Scalable Decentralized Storage System - A Foundational Platform for Decentralized Applications
+200	https://github.com/bittorrent/libutp	GitHub - bittorrent/libutp: uTorrent Transport Protocol library · GitHub
+200	https://github.com/brandonhimpfen/awesome-decentralized-systems?ref=brandonhimpfen.com	GitHub - awelist/awesome-decentralized-systems at brandonhimpfen.com · GitHub
+200	https://github.com/BrendanBenshoof/sneakernet	GitHub - BrendanBenshoof/sneakernet: local to global scale anonymous best effort communication · GitHub
+200	https://github.com/browserify/browserify#usage	GitHub - browserify/browserify: browser-side require() the node.js way · GitHub
+200	https://github.com/ceph/ceph	GitHub - ceph/ceph: Ceph is a distributed object, block, and file storage platform · GitHub
+200	https://github.com/clkao/awesome-dat	GitHub - clkao/awesome-dat: A curated list of the dat data ecosystem. · GitHub
+200	https://github.com/clostra/newnode	GitHub - clostra/newnode: NewNode decentralized Content Distribution Network · GitHub
+200	https://github.com/cmusatyalab/coda	GitHub - cmusatyalab/coda: Coda is an advanced networked filesystem. It has been developed at CMU since 1987 by the systems group of M. Saty
+200	https://github.com/cpl/cryptor	GitHub - cpl/cryptor: Privacy, Anonymity, Freedom - P2P network · GitHub
+ERR	https://github.com/croqaz/awesome-decentr	HTTP Error 404: Not Found
+200	https://github.com/dat-ecosystem-archive/discovery-channel	GitHub - dat-ecosystem-archive/discovery-channel: Search for a key across multiple discovery networks and find peers who answer. [ DEPRECATE
+200	https://github.com/dat-ecosystem-archive/hypercloud/tree/master/docs	hypercloud/docs at master · dat-ecosystem-archive/hypercloud · GitHub
+200	https://github.com/dat-ecosystem-archive/hyperdiscovery	GitHub - dat-ecosystem-archive/hyperdiscovery: [ DEPRECATED - see https://github.com/hyperswarm/replicator for similar functionality. More i
+200	https://github.com/dat-ecosystem-archive/hyperdrive-http	GitHub - dat-ecosystem-archive/hyperdrive-http: HTTP request handler for Hyperdrive and Hypercore [ DEPRECATED - More info on active project
+200	https://github.com/dat-ecosystem-archive/multidat	GitHub - dat-ecosystem-archive/multidat: Manage multiple dat instances [ DEPRECATED - More info on active projects and modules at https://da
+200	https://github.com/dat-ecosystem-archive/multidrive	GitHub - dat-ecosystem-archive/multidrive: Manage multiple hyperdrive instances [ DEPRECATED - More info on active projects and modules at h
+200	https://github.com/dat-ecosystem/dat	GitHub - dat-ecosystem/dat: :floppy_disk: peer-to-peer sharing &amp; live syncronization of files via command line · GitHub
+200	https://github.com/DiegoRBaquero/awesome-webtorrent-clones	GitHub - DiegoRBaquero/awesome-webtorrent-clones: 👥 Product clones using WebTorrent/WebRTC · GitHub
+200	https://github.com/dmotz/trystero	GitHub - dmotz/trystero: ✨🤝✨ Instant peer-to-peer multiplayer for the web — no server required. · GitHub
+200	https://github.com/elifesciences/lens	GitHub - elifesciences/lens: A novel way of viewing eLife articles. · GitHub
+200	https://github.com/estebanrfp/gdb	GitHub - estebanrfp/gdb: GenosDB – Decentralized P2P Graph Database with Security Manager · GitHub
+200	https://github.com/etcd-io/etcd	GitHub - etcd-io/etcd: Distributed reliable key-value store for the most critical data of a distributed system · GitHub
+200	https://github.com/feross/simple-peer	GitHub - feross/simple-peer: 📡 Simple WebRTC video, voice, and data channels · GitHub
+200	https://github.com/feross/simple-websocket	GitHub - feross/simple-websocket: Simple, EventEmitter API for WebSockets · GitHub
+200	https://github.com/filebase	Filebase · GitHub
+200	https://github.com/freenet/web	GitHub - freenet/web · GitHub
+200	https://github.com/friendica/friendica	GitHub - friendica/friendica: Friendica Communications Platform · GitHub
+200	https://github.com/gdamdam/awesome-decentralized-web	GitHub - gdamdam/awesome-decentralized-web: A curated list of peer-to-peer, federated, and local-first protocols, applications, and develope
+200	https://github.com/genderev/assassin	GitHub - genderev/assassin: Assassin is a decentralized database that uses background threads to kill slow JavaScript. · GitHub
+200	https://github.com/gluster/glusterfs	GitHub - gluster/glusterfs: Gluster Filesystem : Build your distributed storage in minutes · GitHub
+200	https://github.com/guerrerocarlos/CacheP2P	GitHub - guerrerocarlos/CacheP2P: &quot;More users = More capacity&quot; · GitHub
+200	https://github.com/HelloZeroNet/ZeroNet	GitHub - HelloZeroNet/ZeroNet: ZeroNet - Decentralized websites using Bitcoin crypto and BitTorrent network · GitHub
+200	https://github.com/holepunchto/dht-rpc	GitHub - holepunchto/dht-rpc: Make RPC calls over a Kademlia based DHT. · GitHub
+200	https://github.com/holepunchto/hyperdb	GitHub - holepunchto/hyperdb: P2P first database · GitHub
+200	https://github.com/holybao/awesome-decentralized-storage	GitHub - holybao/awesome-decentralized-storage: A curated list of proof of storage and decentralized storage resources and links. · GitHub
+200	https://github.com/hyperswarm/replicator	GitHub - hyperswarm/replicator: Replicate data structures easily using hyperswarm · GitHub
+200	https://github.com/hyphanet/fred	GitHub - hyphanet/fred: Freenet REference Daemon · GitHub
+200	https://github.com/i2p/i2p.i2p	GitHub - i2p/i2p.i2p: I2P is an anonymizing network, offering a simple layer that identity-sensitive applications can use to securely commun
+200	https://github.com/i2p/i2p.syndie	GitHub - i2p/i2p.syndie: Syndie is an open source system for operating distributed forums, offering a secure and consistent interface to var
+200	https://github.com/IBM/ipfs-social-proof	GitHub - IBM/ipfs-social-proof: IPFS Social Proof: A decentralized identity and social proof system · GitHub
+200	https://github.com/indutny/elliptic	GitHub - indutny/elliptic: Fast Elliptic Curve Cryptography in plain javascript · GitHub
+200	https://github.com/ipfs	IPFS Project · GitHub
+200	https://github.com/ipfs/awesome-ipfs	GitHub - ipfs/awesome-ipfs: Community list of awesome projects, apps, tools, pinning services and more related to IPFS. · GitHub
+200	https://github.com/ipfs/boxo/tree/main/chunker	boxo/chunker at main · ipfs/boxo · GitHub
+200	https://github.com/ipfs/js-ipfs	GitHub - ipfs/js-ipfs: IPFS implementation in JavaScript · GitHub
+200	https://github.com/ipld/ipld	GitHub - ipld/ipld: This repo holds Website and Specs at https://ipld.io · GitHub
+200	https://github.com/jaywink/socialhome	GitHub - jaywink/socialhome: A federated social home · GitHub
+200	https://github.com/jeremyckahn/chitchatter	GitHub - jeremyckahn/chitchatter: Secure peer-to-peer chat that is serverless, decentralized, and ephemeral · GitHub
+200	https://github.com/joehand/dat-js	GitHub - joehand/dat-js: A pure JavaScript browser-friendly api for using dat (out of date) · GitHub
+200	https://github.com/joehand/dat-now	GitHub - joehand/dat-now: Deploy this to now.sh to host a dat · GitHub
+200	https://github.com/joehand/hypertweet	GitHub - joehand/hypertweet: concept tweet -&gt; hypercore thingy · GitHub
+200	https://github.com/jondashkyle/soundcloud-archiver	GitHub - jondashkyle/soundcloud-archiver · GitHub
+ERR	https://github.com/kadtools/kad	HTTP Error 404: Not Found
+200	https://github.com/kern/filepizza	GitHub - kern/filepizza: :pizza: Peer-to-peer file transfers in your browser · GitHub
+200	https://github.com/kgryte/awesome-peer-to-peer	GitHub - kgryte/awesome-peer-to-peer: A list of peer-to-peer resources. · GitHub
+200	https://github.com/Kikobeats/awesome-network-js	GitHub - Kikobeats/awesome-network-js: A list of network layer resources written pure JS. · GitHub
+200	https://github.com/kwonalbert/riffle	GitHub - kwonalbert/riffle · GitHub
+200	https://github.com/lizardfs/lizardfs	GitHub - lizardfs/lizardfs: LizardFS is an Open Source Distributed File System licensed under GPLv3. · GitHub
+200	https://github.com/m-ld/m-ld-spec	GitHub - m-ld/m-ld-spec: Platform-independent m-ld specification · GitHub
+200	https://github.com/mafintosh/airpaste	GitHub - mafintosh/airpaste: A 1-1 network pipe that auto discovers other peers using mdns · GitHub
+200	https://github.com/mafintosh/airswarm	GitHub - mafintosh/airswarm: Network swarm that automagically discovers other peers on the network using multicast dns · GitHub
+200	https://github.com/mafintosh/blecat	GitHub - mafintosh/blecat: 1-1 pipe over bluetooth low energy · GitHub
+200	https://github.com/mafintosh/discovery-swarm	GitHub - mafintosh/discovery-swarm: A network swarm that uses discovery-channel to find peers · GitHub
+200	https://github.com/mafintosh/dns-discovery	GitHub - mafintosh/dns-discovery: Discovery peers in a distributed system using regular dns and multicast dns. · GitHub
+200	https://github.com/mafintosh/etcdjs	GitHub - mafintosh/etcdjs: Low level etcd v2 client written in Javascript with failover support · GitHub
+200	https://github.com/mafintosh/hash-to-port	GitHub - mafintosh/hash-to-port: Hash a value to a valid port · GitHub
+200	https://github.com/mafintosh/hypercore-archiver	GitHub - mafintosh/hypercore-archiver: A hypercore peer that will backup multiple hypercores/hyperdrives efficiently to disk. · GitHub
+200	https://github.com/mafintosh/hyperirc	GitHub - mafintosh/hyperirc: Read IRC through hypercore · GitHub
+200	https://github.com/mafintosh/hyperpipe	GitHub - mafintosh/hyperpipe: Distributed input/output pipe. · GitHub
+200	https://github.com/mafintosh/hypervision	GitHub - mafintosh/hypervision: P2P Television · GitHub
+200	https://github.com/mafintosh/k-rpc	GitHub - mafintosh/k-rpc: Low-level implementation of the k-rpc protocol used the BitTorrent DHT. · GitHub
+200	https://github.com/mafintosh/multicast-dns	GitHub - mafintosh/multicast-dns: Low level multicast-dns implementation in pure javascript · GitHub
+200	https://github.com/mafintosh/network-address	GitHub - mafintosh/network-address: get the local network address of your machine · GitHub
+200	https://github.com/mafintosh/peerflix	GitHub - mafintosh/peerflix: Streaming torrent client for node.js · GitHub
+200	https://github.com/mafintosh/peervision	GitHub - mafintosh/peervision: a live p2p streaming protocol · GitHub
+200	https://github.com/mafintosh/peervisionary	GitHub - mafintosh/peervisionary: Command line tool that combines airswarm and peervision to stream p2p content over your local network · Gi
+200	https://github.com/mafintosh/polo	GitHub - mafintosh/polo: Polo is a zero configuration service discovery module written completely in Javascript. · GitHub
+200	https://github.com/mafintosh/signalhub	GitHub - mafintosh/signalhub: Simple signalling server that can be used to coordinate handshaking with webrtc or other fun stuff. · GitHub
+200	https://github.com/mafintosh/torrent-mount	GitHub - mafintosh/torrent-mount: Mount a torrent (or magnet link) as a filesystem in real time using torrent-stream and fuse. AKA MAD SCIEN
+200	https://github.com/mafintosh/torrent-stream	GitHub - mafintosh/torrent-stream: The low level streaming torrent engine that peerflix uses · GitHub
+200	https://github.com/mafintosh/utp-native	GitHub - mafintosh/utp-native: Native bindings for libutp · GitHub
+200	https://github.com/mafintosh/webcat	GitHub - mafintosh/webcat: Mad science p2p pipe across the web using webrtc that uses your Github private/public key for authentication and 
+200	https://github.com/maidsafe-archive	MaidSafe-Archive · GitHub
+200	https://github.com/markqvist/reticulum	GitHub - markqvist/Reticulum: The cryptography-based networking stack for building unstoppable networks with LoRa, Packet Radio, WiFi and ev
+200	https://github.com/max-mapper/dhtkv	GitHub - max-mapper/dhtkv: CLI for storing arbitrary key/value data in the bittorrent mainline DHT · GitHub
+200	https://github.com/meshbird/meshbird	GitHub - meshbird/meshbird: Distributed private networking · GitHub
+200	https://github.com/meshcore-dev/meshcore	GitHub - meshcore-dev/MeshCore: A new lightweight, hybrid routing mesh protocol for packet radios · GitHub
+200	https://github.com/meshtastic/meshtastic	GitHub - meshtastic/meshtastic: Meshtastic project website and documentation · GitHub
+200	https://github.com/miguelfreitas/twister-core	GitHub - miguelfreitas/twister-core: twister core / daemon · GitHub
+200	https://github.com/moosefs/moosefs	GitHub - moosefs/moosefs: MooseFS Distributed Storage – Open Source, Petabyte, Fault-Tolerant, Highly Performing, Scalable Network Distribut
+200	https://github.com/multiformats	Multiformats · GitHub
+200	https://github.com/MVP-Labs/data-token	GitHub - MVP-Labs/data-token: Decentralized access control middleware for data exchange and monetization · GitHub
+200	https://github.com/n0-computer/dumbpipe	GitHub - n0-computer/dumbpipe: Unix pipes between devices · GitHub
+200	https://github.com/nostr-protocol/nostr	GitHub - nostr-protocol/nostr: a truly censorship-resistant alternative to Twitter that has a chance of working · GitHub
+200	https://github.com/ntop/n2n	GitHub - ntop/n2n: Peer-to-peer VPN · GitHub
+200	https://github.com/number571/go-peer	GitHub - number571/go-peer: 🔐 Library for developing secure, decentralized, anonymous and quantum-resistant networks in Go language · GitHub
+200	https://github.com/number571/hidden-lake	GitHub - number571/hidden-lake: 🛡️ Anonymous F2F network based on the QB-problem &amp; GP/12 protocol stack. Uses post-quantum cryptographic
+200	https://github.com/onionshare/onionshare	GitHub - onionshare/onionshare: Securely and anonymously share files, host websites, and chat with friends using the Tor network · GitHub
+200	https://github.com/openblockchains/awesome-blockchains	GitHub - openblockchains/awesome-blockchains: A collection about awesome blockchains - open distributed public databases w/ crypto hashes in
+200	https://github.com/openssh/openssh-portable/	GitHub - openssh/openssh-portable: Portable OpenSSH · GitHub
+200	https://github.com/perkeep/perkeep	GitHub - perkeep/perkeep: Perkeep (née Camlistore) is your personal storage system for life: a way of storing, syncing, sharing, modelling a
+200	https://github.com/perlin-network/noise	GitHub - perlin-network/noise: A decentralized P2P networking stack written in Go. · GitHub
+200	https://github.com/permissionlesstech/bitchat	GitHub - permissionlesstech/bitchat: bluetooth mesh chat, IRC vibes · GitHub
+200	https://github.com/polybase	Polybase · GitHub
+200	https://github.com/pr0v3rbs/FirmAE	GitHub - pr0v3rbs/FirmAE: Towards Large-Scale Emulation of IoT Firmware for Dynamic Analysis · GitHub
+200	https://github.com/qaul/qaul.net	GitHub - qaul/qaul.net: Internet Independent Wireless Mesh Communication App · GitHub
+200	https://github.com/RbtsEvrwhr-Riley/CellSol	GitHub - RbtsEvrwhr-Riley/CellSol: CellSol: Long Range Solar Powered Communications Network · GitHub
+200	https://github.com/recallnet/awesome-decentralized-database	GitHub - recallnet/awesome-decentralized-database: A curated list of awesome decentralized databases and related resources. · GitHub
+200	https://github.com/retrohacker/awesome-p2p	GitHub - retrohacker/awesome-p2p: An awesome list for those interested in building decentralized applications · GitHub
+200	https://github.com/RetroShare	RetroShare · GitHub
+200	https://github.com/reverbrain/elliptics	GitHub - reverbrain/elliptics: Distributed storage for medium and large objects with streaming support · GitHub
+200	https://github.com/saft-project/saft/blob/master/SAFT%20Project%20Whitepaper.md	saft/SAFT Project Whitepaper.md at master · saft-project/saft · GitHub
+200	https://github.com/samchon/mutex	GitHub - samchon/mutex: Mutex Server using WebSocket · GitHub
+200	https://github.com/schollz/croc	GitHub - schollz/croc: Easily and securely send things from one computer to another :package: · GitHub
+200	https://github.com/sciencefair-land/sciencefair#technical-details	GitHub - sciencefair-land/sciencefair: The futuristic, fabulous and free desktop app for working with scientific literature :book: · GitHub
+200	https://github.com/slskd/slskd	GitHub - slskd/slskd: A modern client-server application for the Soulseek file sharing network. · GitHub
+200	https://github.com/snarfed/bridgy	GitHub - snarfed/bridgy: 📣 Connects your web site to social media. Likes, retweets, mentions, cross-posting, and more... · GitHub
+200	https://github.com/solid	Solid · GitHub
+200	https://github.com/steve-vincent/awesome-decentralized	GitHub - decentropy/awesome-decentralized: A curated list of decentralized, P2P (peer-to-peer), and distributed platforms and applications (
+200	https://github.com/steveseguin/vdo.ninja	GitHub - steveseguin/vdo.ninja: VDO.Ninja is a powerful tool that lets you bring remote video feeds into OBS or other studio software via We
+200	https://github.com/sudomesh/disaster-radio	GitHub - sudomesh/disaster-radio: A (paused) work-in-progress long-range, low-bandwidth wireless disaster recovery mesh network powered by t
+200	https://github.com/syncthing/syncthing/	GitHub - syncthing/syncthing: Open Source Continuous File Synchronization · GitHub
+200	https://github.com/tahoe-lafs/tahoe-lafs	GitHub - tahoe-lafs/tahoe-lafs: The Tahoe-LAFS decentralized secure filesystem. · GitHub
+200	https://github.com/telehash	telehash · GitHub
+200	https://github.com/thibauts/node-castv2	GitHub - thibauts/node-castv2: An implementation of the Chromecast CASTV2 protocol · GitHub
+200	https://github.com/ThinkParQ/beegfs	GitHub - ThinkParQ/beegfs: Public repository for the BeeGFS Parallel File System · GitHub
+200	https://github.com/TokTok/c-toxcore	GitHub - TokTok/c-toxcore: The future of online communications. · GitHub
+200	https://github.com/tom-james-watson/dat-cp	GitHub - tom-james-watson/dat-cp: dcp | Dat Copy - remote file copy, powered by the Dat protocol · GitHub
+200	https://github.com/tomoko-dev9/nntpchan	GitHub - tomoko-dev9/nntpchan: nntp based decentralized imageboard · GitHub
+200	https://github.com/Tribler/tribler/wiki/Anonymous-Downloading-and-Streaming-specifications	Anonymous Downloading and Streaming specifications · Tribler/tribler Wiki · GitHub
+200	https://github.com/tristanls/k-bucket	GitHub - tristanls/k-bucket: Kademlia DHT K-bucket implementation as a binary tree · GitHub
+200	https://github.com/urbit/urbit	GitHub - urbit/urbit: An operating function · GitHub
+200	https://github.com/watson/airplay-server	GitHub - watson/airplay-server: A low level AirPlay server · GitHub
+200	https://github.com/watson/bonjour	GitHub - watson/bonjour: A Bonjour/Zeroconf protocol implementation in JavaScript · GitHub
+200	https://github.com/watson/geocode-wifi	GitHub - watson/geocode-wifi: Returns a latitude and a longitude given an array of wifi access points · GitHub
+200	https://github.com/watson/ipp-printer	GitHub - watson/ipp-printer: An IPP printer written in Node.js · GitHub
+200	https://github.com/watson/rtsp-server	GitHub - watson/rtsp-server: A low level module for creating RTSP servers · GitHub
+200	https://github.com/watson/rtsp-stream	GitHub - watson/rtsp-stream: A transport agnostic RTSP serial multiplexer module for Node · GitHub
+200	https://github.com/watson/wifi-triangulate	GitHub - watson/wifi-triangulate: Finds your current position on planet earth using the wifi access points in your vicinity · GitHub
+200	https://github.com/webtorrent/bittorrent-dht	GitHub - webtorrent/bittorrent-dht: 🕸 Simple, robust, BitTorrent DHT implementation · GitHub
+200	https://github.com/webtorrent/bittorrent-protocol	GitHub - webtorrent/bittorrent-protocol: Simple, robust, BitTorrent peer wire protocol implementation · GitHub
+200	https://github.com/webtorrent/bittorrent-tracker	GitHub - webtorrent/bittorrent-tracker: 🌊 Simple, robust, BitTorrent tracker (client &amp; server) implementation · GitHub
+200	https://github.com/webtorrent/instant.io	GitHub - webtorrent/instant.io: 🚀 Streaming file transfer over WebTorrent (torrents on the web) · GitHub
+200	https://github.com/webtorrent/magnet-uri	GitHub - webtorrent/magnet-uri: Parse a magnet URI and return an object of keys/values · GitHub
+200	https://github.com/webtorrent/torrent-discovery	GitHub - webtorrent/torrent-discovery: Discover BitTorrent and WebTorrent peers · GitHub
+200	https://github.com/webtorrent/webtorrent	GitHub - webtorrent/webtorrent: ⚡️ Streaming torrent client for the web · GitHub
+200	https://github.com/xtreemfs/xtreemfs	GitHub - xtreemfs/xtreemfs: Distributed Fault-Tolerant File System · GitHub
+200	https://github.com/zerotier/lf	GitHub - zerotier/lf: Fully Decentralized Fully Replicated Key/Value Store · GitHub
+200	https://gitlab.com/autonomi	autonomi · GitLab
+200	https://gun.eco/	GUN — the database for freedom fighters - Docs v2.0
+200	https://handshake.org/	Handshake
+200	https://hypercore-protocol.github.io/new-website/	Hypercore Protocol
+200	https://indieauth.net	IndieAuth
+200	https://indieweb.org	IndieWeb
+200	https://indieweb.org/ActivityPub	ActivityPub - IndieWeb
+200	https://indieweb.org/Micropub	Micropub - IndieWeb
+200	https://indieweb.org/OStatus	OStatus - IndieWeb
+200	https://indieweb.org/POSSE	POSSE - IndieWeb
+200	https://indieweb.org/projects	projects - IndieWeb
+200	https://indieweb.org/WebSub	WebSub - IndieWeb
+200	https://indiewebify.me	IndieWebify.Me - a guide to getting you on the IndieWeb
+200	https://libp2p.io/	libp2p - A modular network stack | libp2p
+200	https://libp2p.io/docs/quic/	QUIC | libp2p
+200	https://libp2p.io/docs/webtransport/	WebTransport | libp2p
+200	https://libsodium.gitbook.io/doc	Introduction | The Sodium crypto library (libsodium)
+200	https://microformats.org	Microformats &#8211; building blocks for data-rich web pages
+200	https://okturtles.org/	okTurtles Foundation
+200	https://openlibernet.org/	OpenLibernet - Take Back The Internet
+200	https://openwrt.org	Making sure you&#39;re not a bot!
+200	https://orbitdb.org/	OrbitDB - Home
+200	https://pleroma.social/	Pleroma &#x2014; a lightweight fediverse server
+200	https://radicle.dev/	Radicle: the sovereign forge
+200	https://redecentralize.github.io/alternative-internet	Alternative Internet
+200	https://scuttlebutt.nz	Scuttlebutt
+200	https://secushare.org/	SECUSHARE
+200	https://sia.tech/#live-network	Decentralized storage for builders | Sia
+ERR	https://sourceforge.net/projects/waste/	HTTP Error 403: Forbidden
+200	https://ssbc.github.io/ssb-db/	Secure Scuttlebutt - SSBC
+ERR	https://techinfodepot.shoutwiki.com	<urlopen error [Errno 61] Connection refused>
+200	https://web.archive.org/web/20181228005033/http://decentralizedweb.net/	Decentralized Web Summit 2018: Global Visions / Working Code
+200	https://web.archive.org/web/20190716181156/http://protocol.ai/blog/why-is-decentralized-critical/	Why is decentralized and distributed file storage critical for a better web? - Protocol Labs
+200	https://web.archive.org/web/20190716181502/http://protocol.ai/blog/filecoin-proof-of-replication-power-fault-tolerance-research-roadmap/	Filecoin: Proof-of-Replication, Power-Fault-Tolerance and Research Roadmap - Protocol Labs
+200	https://web.mit.edu/kerberos/	Kerberos: The Network Authentication Protocol
+200	https://webmention.io	Webmention.io
+200	https://webrtc.googlesource.com/src	src - Git at Google
+200	https://wiki.bitmessage.org/	Bitmessage Wiki
+200	https://www.cs.cornell.edu/lorenzo/papers/sosp05.pdf	
+200	https://www.resilio.com/index.html	Resilio is fast file access and sync, everywhere | Part of Nasuni
+200	https://www.storj.io/	Storj — the distributed cloud
+200	https://www.torproject.org	Tor Project | Anonymity Online
+200	https://yacy.net/	Home - YaCy
