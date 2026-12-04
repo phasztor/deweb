@@ -64,7 +64,10 @@ $('joinBtn').onclick = async () => {
 let inv
   try { inv = parse(token) } catch { return log('bad token payload') }
   log('joining room ' + inv.app + '/' + inv.room + ' ...')
-  const room = joinRoom({ appId: inv.app }, inv.room, { onJoinError: () => {} })
+  const room = joinRoom({ appId: inv.app }, inv.room, {
+    onJoinError: () => {},
+    relayUrls: ['wss://relay.damus.io','wss://nos.lol','wss://relay.nostr.band','wss://relay.snort.social'],
+  })
   let done = false
   const t = setTimeout(() => { if (!done) { done = true; log('no peer within 20s (relay-only / try again)') ; room.leave() } }, 20000)
   room.onPeerJoin(({ peerId, userId }) => {

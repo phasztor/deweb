@@ -1,0 +1,37 @@
+[    2651ms] [LOG] hosting chaps.local/demo @ http://localhost:8096/host:5
+[    3045ms] [LOG] waiting for a peer... @ http://localhost:8096/host:5
+[    3081ms] [ERROR] WebSocket connection to 'wss://relay.bitcoindistrict.org/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[    3081ms] [ERROR] WebSocket connection to 'wss://nostrue.com/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[    3081ms] [ERROR] WebSocket connection to 'wss://nostr.vulpem.com/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[    3081ms] [ERROR] WebSocket connection to 'wss://relay.lnau.net/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[    3081ms] [ERROR] WebSocket connection to 'wss://nostr-relay.corb.net/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[    6424ms] [ERROR] WebSocket connection to 'wss://relay.bitcoindistrict.org/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[    6429ms] [ERROR] WebSocket connection to 'wss://nostrue.com/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[    6434ms] [ERROR] WebSocket connection to 'wss://nostr.vulpem.com/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[    6443ms] [ERROR] WebSocket connection to 'wss://nostr-relay.corb.net/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[    6455ms] [ERROR] WebSocket connection to 'wss://relay.lnau.net/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[   13173ms] [ERROR] WebSocket connection to 'wss://relay.bitcoindistrict.org/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[   13176ms] [ERROR] WebSocket connection to 'wss://nostrue.com/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[   13455ms] [ERROR] WebSocket connection to 'wss://nostr.vulpem.com/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[   14218ms] [ERROR] WebSocket connection to 'wss://nostr-relay.corb.net/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[   14793ms] [ERROR] WebSocket connection to 'wss://relay.lnau.net/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[   27939ms] [ERROR] WebSocket connection to 'wss://nostr.vulpem.com/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[   28820ms] [ERROR] WebSocket connection to 'wss://nostr-relay.corb.net/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[   29708ms] [ERROR] WebSocket connection to 'wss://nostrue.com/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[   30226ms] [ERROR] WebSocket connection to 'wss://relay.bitcoindistrict.org/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[   31866ms] [ERROR] WebSocket connection to 'wss://relay.lnau.net/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[   59176ms] [ERROR] WebSocket connection to 'wss://nostr.vulpem.com/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[   59220ms] [ERROR] WebSocket connection to 'wss://nostr-relay.corb.net/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[   60076ms] [ERROR] WebSocket connection to 'wss://relay.bitcoindistrict.org/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[   60341ms] [ERROR] WebSocket connection to 'wss://relay.lnau.net/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[   60467ms] [ERROR] WebSocket connection to 'wss://nostrue.com/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[  114133ms] [ERROR] WebSocket connection to 'wss://nostr-relay.corb.net/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[  114514ms] [ERROR] WebSocket connection to 'wss://relay.bitcoindistrict.org/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[  115436ms] [ERROR] WebSocket connection to 'wss://nostrue.com/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[  116406ms] [ERROR] WebSocket connection to 'wss://nostr.vulpem.com/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[  117818ms] [ERROR] WebSocket connection to 'wss://relay.lnau.net/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[  220802ms] [ERROR] WebSocket connection to 'wss://nostr-relay.corb.net/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[  221172ms] [ERROR] WebSocket connection to 'wss://relay.bitcoindistrict.org/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[  222093ms] [ERROR] WebSocket connection to 'wss://nostrue.com/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[  223063ms] [ERROR] WebSocket connection to 'wss://nostr.vulpem.com/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1
+[  224476ms] [ERROR] WebSocket connection to 'wss://relay.lnau.net/' failed: Error in connection establishment: net::ERR_PROXY_CONNECTION_FAILED @ https://esm.sh/@trystero-p2p/core@0.23.0/es2022/core.mjs:1

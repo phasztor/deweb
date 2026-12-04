@@ -43,6 +43,7 @@ async function cmdJoin(token: string) {
 }
 
 function cmdServe(port: number) {
+  const { token: sharedToken, payload: sharedPayload } = createInvite({ app: 'chaps.local', room: 'demo', ttlSec: 3600 })
   const server = createServer((req, res) => {
     const url = new URL(req.url ?? '/', `http://localhost:${port}`)
     if (url.pathname === '/health') {
@@ -51,9 +52,8 @@ function cmdServe(port: number) {
       return
     }
     if (url.pathname === '/invite') {
-      const { token } = createInvite({ app: 'chaps.local', room: 'demo', ttlSec: 600 })
       res.writeHead(200, { 'content-type': 'text/plain' })
-      res.end(token)
+      res.end(sharedToken)
       return
     }
     if (url.pathname === '/' || url.pathname === '/join' || url.pathname === '/join.html') {
@@ -73,7 +73,7 @@ function stop(){if(scan)scan.stop().catch(()=>{});scan=null;$('scan').hidden=fal
 $('stop').onclick=stop
 function parse(t){const b=t.split(':')[1].split('.')[0];return JSON.parse(decodeURIComponent(escape(atob(b.replace(/-/g,'+').replace(/_/g,'/')))))}
 $('join').onclick=()=>{const t=$('token').value.trim();if(!t.startsWith('chaps:'))return log('bad token');let inv;try{inv=parse(t)}catch{return log('bad payload')}
-log('joining '+inv.app+'/'+inv.room);const room=joinRoom({appId:inv.app},inv.room,{onJoinError:()=>{}});let done=false
+log('joining '+inv.app+'/'+inv.room);const room=joinRoom({appId:inv.app},inv.room,{onJoinError:()=>{},relayUrls:['wss://relay.damus.io','wss://nos.lol','wss://relay.nostr.band','wss://relay.snort.social']});let done=false
 setTimeout(()=>{if(!done){done=true;log('no peer in 20s');room.leave()}},20000)
 room.onPeerJoin(({peerId,userId})=>{if(done)return;done=true;log('CONNECTED rung 7 — peer '+peerId+' key '+(userId||'').slice(0,16))})
 room.onPeerLeave(({peerId})=>log('left '+peerId))}
@@ -82,15 +82,33 @@ room.onPeerLeave(({peerId})=>log('left '+peerId))}
       res.end(html)
       return
     }
+    if (url.pathname === '/host' || url.pathname === '/host.html') {
+      const html = `<!doctype html><meta charset=utf-8><title>CHAPS host</title>
+<body style="font-family:system-ui;max-width:40rem;margin:2rem auto"><h1>CHAPS host</h1>
+<pre id=token style="white-space:pre-wrap;word-break:break-all"></pre><div id=log style="background:#f5f5f5;padding:.6rem;min-height:3rem"></div>
+<script type=module>
+import {joinRoom} from 'https://esm.sh/trystero@0.23.0'
+const log=m=>{document.getElementById('log').textContent+='\\n'+m;console.log(m)}
+const app='chaps.local',room='demo'
+document.getElementById('token').textContent=${JSON.stringify(sharedToken)}
+log('hosting '+app+'/'+room)
+const r=joinRoom({appId:app},room,{onJoinError:()=>{},relayUrls:['wss://relay.damus.io','wss://nos.lol','wss://relay.nostr.band','wss://relay.snort.social']})
+r.onPeerJoin(({peerId,userId})=>log('PEER JOINED: '+peerId+' key '+(userId||'').slice(0,16)))
+r.onPeerLeave(({peerId})=>log('left '+peerId))
+log('waiting for a peer...')
+</script>`;
+      res.writeHead(200, { 'content-type': 'text/html' })
+      res.end(html)
+      return
+    }
     if (url.pathname === '/qr') {
-      const { token } = createInvite({ app: 'chaps.local', room: 'demo', ttlSec: 3600 })
       res.writeHead(200, { 'content-type': 'text/html' })
       res.end(`<!doctype html><meta charset=utf-8><title>CHAPS QR</title>
 <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
 <body style="font-family:system-ui;text-align:center;margin:2rem">
 <h1>Scan this invite</h1><div id="q" style="display:inline-block"></div>
 <p style="font-size:.8rem;color:#666">open join.html on the phone → Scan QR</p>
-<script>new QRCode(document.getElementById('q'),{text:${JSON.stringify(token)},width:280,height:280})</script>`)
+<script>new QRCode(document.getElementById('q'),{text:${JSON.stringify(sharedToken)},width:280,height:280})</script>`)
       return
     }
     // tiny trial page
@@ -106,7 +124,10 @@ room.onPeerLeave(({peerId})=>log('left '+peerId))}
 async function cmdHost(port: number) {
   const { token, payload } = createInvite({ app: 'chaps.local', room: 'demo', ttlSec: 3600 })
   const { joinRoom } = await import('trystero')
-  const room = joinRoom({ appId: payload.app }, payload.room, { onJoinError: () => {} })
+  const room = joinRoom({ appId: payload.app }, payload.room, {
+    onJoinError: () => {},
+    relayUrls: ['wss://relay.damus.io', 'wss://nos.lol', 'wss://relay.nostr.band', 'wss://relay.snort.social'],
+  })
   room.onPeerJoin(({ peerId }: { peerId: string }) => console.error(`peer joined: ${peerId}`))
   console.log(token) // the invite to share
   console.error(`hosting room ${payload.app}/${payload.room} — share the token`)
