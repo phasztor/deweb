@@ -3,6 +3,14 @@
 //   (the invite token is the out-of-band artifact, SPEC R1 rung 8; join races rungs 1-8)
 //   serve [port]   start a local HTTP server (health + invite + a tiny web trial page)
 //   selftest       run the ladder self-check (rung 8 floor + relay-only) without network
+// Node lacks WebRTC; polyfill from @roamhq/wrtc so Trystero can run headless.
+import wrtc from '@roamhq/wrtc'
+const g = globalThis as any
+if (!g.RTCPeerConnection) {
+  g.RTCPeerConnection = wrtc.RTCPeerConnection
+  g.RTCSessionDescription = wrtc.RTCSessionDescription
+  g.RTCIceCandidate = wrtc.RTCIceCandidate
+}
 import { createServer } from 'node:http'
 import { createInvite, verifyInvite } from './invite.js'
 import { connectLadder } from './ladder.js'
@@ -14,8 +22,10 @@ function arg(name: string, def?: string): string | undefined {
 
 async function cmdJoin(token: string) {
   const invite = verifyInvite(token)
+  const noQr = process.argv.includes('--no-qr')
   const r = await connectLadder(invite, {
     budgetMs: Number(arg('budget', '20000')),
+    timeouts: noQr ? { 8: 0 } : undefined,
     onRung: (rung, o) => console.error(`rung ${rung}: ${o}`),
   })
   if (!r) {
@@ -49,12 +59,25 @@ function cmdServe(port: number) {
   server.listen(port, () => console.log(`CHAPS serving on http://localhost:${port}`))
 }
 
+async function cmdHost(port: number) {
+  const { token, payload } = createInvite({ app: 'chaps.local', room: 'demo', ttlSec: 3600 })
+  const { joinRoom } = await import('trystero')
+  const room = joinRoom({ appId: payload.app }, payload.room, { onJoinError: () => {} })
+  room.onPeerJoin(({ peerId }: { peerId: string }) => console.error(`peer joined: ${peerId}`))
+  console.log(token) // the invite to share
+  console.error(`hosting room ${payload.app}/${payload.room} — share the token`)
+  // keep alive
+  setInterval(() => {}, 1 << 30)
+}
+
 async function main() {
   const cmd = process.argv[2]
   if (cmd === 'join') {
     const token = process.argv[3]
-    if (!token) throw new Error('usage: join <token>')
+    if (!token) throw new Error('usage: join <token> [--no-qr]')
     await cmdJoin(token)
+  } else if (cmd === 'host') {
+    await cmdHost(Number(process.argv[3] ?? 8080))
   } else if (cmd === 'serve') {
     cmdServe(Number(process.argv[3] ?? arg('port', '8080')))
   } else if (cmd === 'selftest') {

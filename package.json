@@ -13,6 +13,7 @@
     "selftest": "tsx src/cli.ts selftest"
   },
   "dependencies": {
+    "@roamhq/wrtc": "^0.10.0",
     "trystero": "^0.23.0"
   },
   "devDependencies": {
