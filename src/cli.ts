@@ -56,8 +56,28 @@ function cmdServe(port: number) {
       res.end(token)
       return
     }
-    if (url.pathname === '/join.html' || url.pathname === '/join') {
-      const html = readFileSync(new URL('../join.html', import.meta.url), 'utf8')
+    if (url.pathname === '/' || url.pathname === '/join' || url.pathname === '/join.html') {
+      const html = `<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>CHAPS join</title>
+<style>body{font-family:system-ui;max-width:34rem;margin:1.5rem auto;padding:0 1rem}textarea{width:100%;height:5rem;font-family:monospace;font-size:.8rem}button{padding:.6rem 1rem;font-size:1rem}#log{white-space:pre-wrap;background:#f5f5f5;padding:.6rem;min-height:3rem;font-size:.85rem}</style>
+<h1>CHAPS — join</h1><p>Paste the invite or scan the host QR, then Join.</p>
+<div><button id=scan>Scan QR</button> <button id=join>Join</button> <button id=stop hidden>Stop</button></div><div id=qr></div>
+<textarea id=token placeholder="chaps:..."></textarea><div id=log>idle.</div>
+<script type=module>
+import {joinRoom} from 'https://esm.sh/trystero@0.23.0'
+import {Html5Qrcode} from 'https://esm.sh/html5-qrcode@2.3.8'
+const $=id=>document.getElementById(id),log=m=>{$('log').textContent+='\\n'+m;console.log(m)}
+let scan=null
+$('scan').onclick=async()=>{try{scan=new Html5Qrcode('qr');await scan.start({facingMode:'environment'},{fps:10,qrbox:240},t=>{$('token').value=t;log('scanned');stop()})}catch(e){log('scan err '+e.message)}}
+function stop(){if(scan)scan.stop().catch(()=>{});scan=null;$('scan').hidden=false;$('stop').hidden=true}
+$('stop').onclick=stop
+function parse(t){const b=t.split(':')[1].split('.')[0];return JSON.parse(decodeURIComponent(escape(atob(b.replace(/-/g,'+').replace(/_/g,'/')))))}
+$('join').onclick=()=>{const t=$('token').value.trim();if(!t.startsWith('chaps:'))return log('bad token');let inv;try{inv=parse(t)}catch{return log('bad payload')}
+log('joining '+inv.app+'/'+inv.room);const room=joinRoom({appId:inv.app},inv.room,{onJoinError:()=>{}});let done=false
+setTimeout(()=>{if(!done){done=true;log('no peer in 20s');room.leave()}},20000)
+room.onPeerJoin(({peerId,userId})=>{if(done)return;done=true;log('CONNECTED rung 7 — peer '+peerId+' key '+(userId||'').slice(0,16))})
+room.onPeerLeave(({peerId})=>log('left '+peerId))}
+</script>`;
       res.writeHead(200, { 'content-type': 'text/html' })
       res.end(html)
       return
