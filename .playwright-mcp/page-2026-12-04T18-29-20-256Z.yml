@@ -1,0 +1,4 @@
+- generic [active] [ref=f3e1]:
+  - heading "CHAPS host" [level=1] [ref=f3e2]
+  - generic [ref=f3e3]: chaps:eyJ2IjoxLCJhcHAiOiJjaGFwcy5sb2NhbCIsInJvb20iOiJkZW1vIiwieHB1YiI6IjMwMmEzMDA1MDYwMzJiNjU3MDAzMjEwMGRmZGZlOGIzNzhjYjI4ZDhmMmIxYTgxZTAxM2Y3Y2ZlNGI3OWFjNTkxNTdhMTE5YmRmNGVjNWJmNDc3ZmY0NGYiLCJleHAiOjE3OTY0MTI1MjEyMTIsIm4iOiJkNTY2ZjUzYjBlODYyZGE2IiwiaG9zdCI6Imh0dHA6Ly8xOTIuMTY4LjAuMTUzOjgxMDIifQ.fkYfXZHvYeBFD3v5bb_nyRKOu7yTsnBvj4vREfTNrgmkloX4eWC8PMZVJ8-IdgeYbpj6_rTJdV2JGdS1UOvWAg
+  - generic [ref=f3e4]: hosting chaps.local/demo (LAN via laptop server) waiting for a peer...

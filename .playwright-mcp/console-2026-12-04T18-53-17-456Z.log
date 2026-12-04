@@ -1,0 +1,29 @@
+[     215ms] [LOG] hosting chaps.local/demo (LAN via laptop server) @ http://localhost:8109/host:4
+[     215ms] [LOG] waiting for a peer... @ http://localhost:8109/host:4
+[  128110ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8109/signal?to=host&since=0:0
+[  128518ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8109/signal?to=host&since=0:0
+[  128923ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8109/signal?to=host&since=0:0
+[  129330ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8109/signal?to=host&since=0:0
+[  129742ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8109/signal?to=host&since=0:0
+[  130151ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8109/signal?to=host&since=0:0
+[  130564ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8109/signal?to=host&since=0:0
+[  130977ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8109/signal?to=host&since=0:0
+[  131387ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8109/signal?to=host&since=0:0
+[  131799ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8109/signal?to=host&since=0:0
+[  132210ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8109/signal?to=host&since=0:0
+[  132621ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8109/signal?to=host&since=0:0
+[  133031ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8109/signal?to=host&since=0:0
+[  133443ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8109/signal?to=host&since=0:0
+[  133853ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8109/signal?to=host&since=0:0
+[  134263ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8109/signal?to=host&since=0:0
+[  134672ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8109/signal?to=host&since=0:0
+[  135081ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8109/signal?to=host&since=0:0
+[  135491ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8109/signal?to=host&since=0:0
+[  135903ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8109/signal?to=host&since=0:0
+[  136313ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8109/signal?to=host&since=0:0
+[  136725ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8109/signal?to=host&since=0:0
+[  137136ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8109/signal?to=host&since=0:0
+[  137547ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8109/signal?to=host&since=0:0
+[  137955ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8109/signal?to=host&since=0:0
+[  138368ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8109/signal?to=host&since=0:0
+[  138775ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8109/signal?to=host&since=0:0

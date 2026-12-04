@@ -1,0 +1,5 @@
+[   39974ms] [LOG] joining chaps.local/demo via http://192.168.0.153:8099 @ http://localhost:8099/:8
+[   40545ms] [ERROR] Failed to load resource: net::ERR_PROXY_CONNECTION_FAILED @ http://192.168.0.153:8099/signal:0
+[   40548ms] TypeError: Failed to fetch
+    at post (http://localhost:8099/:16:23)
+    at $.onclick (http://localhost:8099/:29:7)

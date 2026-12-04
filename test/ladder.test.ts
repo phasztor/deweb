@@ -42,3 +42,52 @@ test('rung_reported fires per attempt (R24 metric)', async () => {
   assert.ok(calls.length >= 3) // 1, 7, then 8 (or 2..)
   assert.ok(calls.includes(8))
 })
+
+test('useTransports consults the registry for rung 2', async () => {
+  const { register, clearRegistry, resetSeed, seedDefaults } = await import('../src/transports.js')
+  clearRegistry()
+  resetSeed()
+  seedDefaults() // seed the 8 stubs first
+  register('ipv6ll', async () => ({ rung: 2, transport: 'ipv6ll', handle: 1 }), { rung: 2, priority: 1, needsNetwork: false }) // override rung 2
+  const { payload } = createInvite({ app, room: 'rtrans' })
+  const r = await connectLadder(payload, {
+    budgetMs: 2000,
+    timeouts: { 1: 1, 7: 1, 2: 100 },
+    stub: true,
+    useTransports: true,
+  })
+  assert.equal(r?.rung, 2)
+  assert.equal(r?.transport, 'ipv6ll')
+  clearRegistry()
+  resetSeed()
+})
+
+test('netOrder reorders rungs (captive portal → QR first)', async () => {
+  const { payload } = createInvite({ app, room: 'rnet' })
+  const tried: number[] = []
+  const r = await connectLadder(payload, {
+    budgetMs: 2000,
+    timeouts: { 1: 1, 7: 1 },
+    stub: true,
+    netOrder: { recommendedRungs: [8], skipRungs: [1, 2, 3, 4, 5, 6, 7] },
+    onRung: (rung) => tried.push(rung),
+  })
+  assert.equal(r?.rung, 8)
+  // only rung 8 should be attempted (all others skipped)
+  assert.deepEqual(tried, [8])
+})
+
+test('netOrder still falls through to remaining rungs if the recommended miss', async () => {
+  const { payload } = createInvite({ app, room: 'rnet2' })
+  const tried: number[] = []
+  const r = await connectLadder(payload, {
+    budgetMs: 2000,
+    timeouts: { 1: 1, 7: 1, 8: 0 }, // disable the QR floor so it must fall through
+    stub: true,
+    netOrder: { recommendedRungs: [2], skipRungs: [] },
+    onRung: (rung) => tried.push(rung),
+  })
+  // rung 2 misses (stub), then the rest run; 8 disabled → null
+  assert.equal(r, null)
+  assert.equal(tried[0], 2) // recommended rung tried first
+})

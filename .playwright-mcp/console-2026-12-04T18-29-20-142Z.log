@@ -1,0 +1,22 @@
+[      32ms] [LOG] hosting chaps.local/demo (LAN via laptop server) @ http://localhost:8102/host:4
+[      33ms] [LOG] waiting for a peer... @ http://localhost:8102/host:4
+[  165034ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8102/signal?to=host&since=0:0
+[  165439ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8102/signal?to=host&since=0:0
+[  165844ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8102/signal?to=host&since=0:0
+[  166254ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8102/signal?to=host&since=0:0
+[  166660ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8102/signal?to=host&since=0:0
+[  167067ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8102/signal?to=host&since=0:0
+[  167472ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8102/signal?to=host&since=0:0
+[  167878ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8102/signal?to=host&since=0:0
+[  168283ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8102/signal?to=host&since=0:0
+[  168689ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8102/signal?to=host&since=0:0
+[  169095ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8102/signal?to=host&since=0:0
+[  169501ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8102/signal?to=host&since=0:0
+[  169905ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8102/signal?to=host&since=0:0
+[  170315ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8102/signal?to=host&since=0:0
+[  170721ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8102/signal?to=host&since=0:0
+[  171126ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8102/signal?to=host&since=0:0
+[  171533ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8102/signal?to=host&since=0:0
+[  171938ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8102/signal?to=host&since=0:0
+[  172342ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8102/signal?to=host&since=0:0
+[  172746ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8102/signal?to=host&since=0:0

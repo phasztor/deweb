@@ -1,0 +1,8 @@
+- generic [ref=f1e1]:
+  - heading "CHAPS — join" [level=1] [ref=f1e2]
+  - paragraph [ref=f1e3]: Paste the invite or scan the host QR, then Join.
+  - generic [ref=f1e4]:
+    - button "Scan QR" [ref=f1e5]
+    - button "Join" [active] [ref=f1e6]
+  - textbox "chaps:..." [ref=f1e7]: chaps:eyJ2IjoxLCJhcHAiOiJjaGFwcy5sb2NhbCIsInJvb20iOiJkZW1vIiwieHB1YiI6IjMwMmEzMDA1MDYwMzJiNjU3MDAzMjEwMGFjMDYwODE0NThmZWY2ZmVmYWRjOTZkNDYyNGMwOTBkYTc2MDg1MGRlNWU5ZWIyOTEzMGUzNThjODZkZTdmNWUiLCJleHAiOjE3OTY0MTEwNjA0NTgsIm4iOiI0MjY4Y2E1OWIzN2UxNWZjIn0.SYkrwEV1fw7riPXD-E4m0sHTZIhjOWIqGEQMf7ELjFAgMMXhco_lOTQTckkJyrrCxarcIUcjk-HGa_ACkX_KBQ
+  - generic [ref=f1e8]: idle. joining chaps.local/demo (LAN via laptop server) offer sent, waiting for answer... answer applied

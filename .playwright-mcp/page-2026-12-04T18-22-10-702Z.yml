@@ -1,0 +1,8 @@
+- generic [active] [ref=e1]:
+  - heading "CHAPS — join" [level=1] [ref=e2]
+  - paragraph [ref=e3]: Paste the invite or scan the host QR, then Join.
+  - generic [ref=e4]:
+    - button "Scan QR" [ref=e5]
+    - button "Join" [ref=e6]
+  - textbox "chaps:..." [ref=e7]
+  - generic [ref=e8]: idle.

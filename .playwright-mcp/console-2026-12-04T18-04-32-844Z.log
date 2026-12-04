@@ -1,0 +1,4 @@
+[     379ms] [LOG] joining chaps.local/demo (LAN via laptop server) @ http://localhost:8098/:8
+[     564ms] [LOG] offer sent, waiting for answer... @ http://localhost:8098/:8
+[    1378ms] [LOG] answer applied @ http://localhost:8098/:8
+[    1461ms] [LOG] CONNECTED rung 1 — data channel open (LAN) @ http://localhost:8098/:8

@@ -24,6 +24,10 @@ export interface InvitePayload {
   exp: number
   /** nonce, hex */
   n: string
+  /** optional LAN signaling base URL of the host, e.g. 'http://192.168.0.153:8098'.
+   *  When present the joiner posts /signal here (not its own origin) so a phone whose
+   *  join page is served by its own Termux localhost still reaches the laptop host. */
+  host?: string
 }
 
 const b64u = (b: Buffer) => b.toString('base64url')
@@ -40,6 +44,8 @@ export interface CreateOpts {
   ttlSec?: number
   /** pin this peer's fingerprint (the invitee is expected to be this key) */
   pinFingerprint?: string
+  /** LAN signaling base URL of the host (e.g. 'http://192.168.0.153:8098') */
+  host?: string
 }
 
 export function createInvite(opts: CreateOpts, signingKey?: ReturnType<typeof generateKeyPairSync>['privateKey']): { token: string; payload: InvitePayload } {
@@ -53,6 +59,7 @@ export function createInvite(opts: CreateOpts, signingKey?: ReturnType<typeof ge
     fp: opts.pinFingerprint,
     exp: Date.now() + (opts.ttlSec ?? 600) * 1000,
     n: randomBytes(8).toString('hex'),
+    host: opts.host,
   }
   const body = b64u(Buffer.from(JSON.stringify(payload)))
   const sig = b64u(sign(null, Buffer.from(body), key))

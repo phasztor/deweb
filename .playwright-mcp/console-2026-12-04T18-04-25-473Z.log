@@ -1,2 +1,6 @@
 [     124ms] [LOG] hosting chaps.local/demo (LAN via laptop server) @ http://localhost:8098/host:4
 [     125ms] [LOG] waiting for a peer... @ http://localhost:8098/host:4
+[    8344ms] [LOG] host conn: connecting @ http://localhost:8098/host:4
+[    8356ms] [LOG] answered j67we4e @ http://localhost:8098/host:4
+[    8824ms] [LOG] host conn: connected @ http://localhost:8098/host:4
+[    8834ms] [LOG] PEER CONNECTED — data channel open (rung 1, LAN) @ http://localhost:8098/host:4

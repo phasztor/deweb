@@ -1,0 +1,8 @@
+- generic [ref=e1]:
+  - heading "CHAPS — join" [level=1] [ref=e2]
+  - paragraph [ref=e3]: Paste the invite or scan the host QR, then Join.
+  - generic [ref=e4]:
+    - button "Scan QR" [ref=e5]
+    - button "Join" [active] [ref=e6]
+  - textbox "chaps:..." [ref=e7]: chaps:eyJ2IjoxLCJhcHAiOiJjaGFwcy5sb2NhbCIsInJvb20iOiJkZW1vIiwieHB1YiI6IjMwMmEzMDA1MDYwMzJiNjU3MDAzMjEwMGM4NDFkYmM5YTU4ZDE1MzliNzk3ZDI1ZjJlNTdhOTYyMmQyOWM2YzU3ZWNjODBhYWE2NjRmNGVjNzdiZGYxN2YiLCJleHAiOjE3OTY0MTE4NDg0MDEsIm4iOiJmMWVkOGQyMzg0YzM4YmM2IiwiaG9zdCI6Imh0dHA6Ly8xOTIuMTY4LjAuMTUzOjgwOTkifQ.BQE_QsFM3RktKoUwyykjuVeN-qeWIgFAd7fubad3GDjanNvsilRRTRmHnT9veR6dtqHv1DNyTBHxaTWQlAtnAQ
+  - generic [ref=e8]: idle. joining chaps.local/demo via http://192.168.0.153:8099
