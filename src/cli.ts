@@ -3,15 +3,22 @@
 //   (the invite token is the out-of-band artifact, SPEC R1 rung 8; join races rungs 1-8)
 //   serve [port]   start a local HTTP server (health + invite + a tiny web trial page)
 //   selftest       run the ladder self-check (rung 8 floor + relay-only) without network
-// Node lacks WebRTC; polyfill from @roamhq/wrtc so Trystero can run headless.
-import wrtc from '@roamhq/wrtc'
-const g = globalThis as any
-if (!g.RTCPeerConnection) {
-  g.RTCPeerConnection = wrtc.RTCPeerConnection
-  g.RTCSessionDescription = wrtc.RTCSessionDescription
-  g.RTCIceCandidate = wrtc.RTCIceCandidate
+// Node lacks WebRTC; polyfill from @roamhq/wrtc *if available* so Trystero can run headless.
+// On Termux/Android the native module won't build — we skip it (serve/selftest still work;
+// join/host that need WebRTC must run in a browser instead).
+try {
+  const g = globalThis as any
+  if (!g.RTCPeerConnection) {
+    const wrtc = await import('@roamhq/wrtc')
+    g.RTCPeerConnection = wrtc.RTCPeerConnection
+    g.RTCSessionDescription = wrtc.RTCSessionDescription
+    g.RTCIceCandidate = wrtc.RTCIceCandidate
+  }
+} catch {
+  // no wrtc (Termux) — fine for serve/selftest; join/host will report "WebRTC unavailable"
 }
 import { createServer } from 'node:http'
+import { readFileSync } from 'node:fs'
 import { createInvite, verifyInvite } from './invite.js'
 import { connectLadder } from './ladder.js'
 
@@ -47,6 +54,12 @@ function cmdServe(port: number) {
       const { token } = createInvite({ app: 'chaps.local', room: 'demo', ttlSec: 600 })
       res.writeHead(200, { 'content-type': 'text/plain' })
       res.end(token)
+      return
+    }
+    if (url.pathname === '/join.html' || url.pathname === '/join') {
+      const html = readFileSync(new URL('../join.html', import.meta.url), 'utf8')
+      res.writeHead(200, { 'content-type': 'text/html' })
+      res.end(html)
       return
     }
     if (url.pathname === '/qr') {
